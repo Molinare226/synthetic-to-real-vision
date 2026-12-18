@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "unit_tests_passed": 14,
+  "api_report": "reports/glucose_v2_api_verification.json",
+  "post_restart_smoke": "reports/glucose_v2_api_smoke.json",
+  "checkpoint_sha256": "dad860de2ad478ce12f04656e507123c2e2c6c7f94b91e2c0c763dc8f02d40cd",
+  "remote_gpu_released": true,
+  "implementation_sha256": {
+    "src/segment_ocr/glucose_robust.py": "2f3470c1609e8201050961354bf5ab3da2892ddcc412c2318a834c21c3bc51f8",
+    "src/segment_ocr/glucose_refine_train.py": "531f36aeafe3c2c16d803a36e136e9ff6753ba886e9a376f99ea8aa7d0670a41",
+    "src/segment_ocr/glucose_api.py": "b5178390c2b1c242a5cec3293eec6b921f2fc2c0bf82068c0fda5085b571b1f7",
+    "scripts/evaluate_glucose_v2.py": "814e95e8c92f0d90185c73c0b6a56c44695c3de47446d6b07d58073ec97b84ac",
+    "scripts/verify_glucose_v2_api.py": "637aa76574afa0e1473119994669c8d9ce9b821771d639fd380bc57ba1e38582",
+    "tests/test_glucose_policy.py": "63f1e7e4df862bb6d1e7ae09dd95c80b63f8d3b2dcddfbc65f66c2fd149dc263"
+  }
+}

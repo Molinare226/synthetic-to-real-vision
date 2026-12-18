@@ -1,0 +1,329 @@
+{
+  "images": 5,
+  "accepted": 2,
+  "correct": null,
+  "exact_rate_all": null,
+  "accuracy_among_accepted": null,
+  "statuses": {
+    "candidate_needs_review": 2,
+    "uncertain_reading": 1,
+    "no_reading": 2
+  },
+  "checkpoint_sha256": "dad860de2ad478ce12f04656e507123c2e2c6c7f94b91e2c0c763dc8f02d40cd",
+  "caveat": "Previously inspected benchmark: regression measurement, not a fresh independent test. Ground-truth strings reconstructed from imperfect boxes.",
+  "rows": [
+    {
+      "id": "670cff61c3d792451.png_e1080.webp",
+      "reading": "5.7",
+      "digits": "57",
+      "status": "candidate_needs_review",
+      "primary_digit_boxes": [
+        {
+          "xyxy": [
+            517.69,
+            378.11,
+            602.45,
+            519.61
+          ],
+          "class": "5",
+          "score": 0.8114
+        },
+        {
+          "xyxy": [
+            613.71,
+            381.46,
+            683.33,
+            513.4
+          ],
+          "class": "7",
+          "score": 0.9044
+        }
+      ],
+      "decimal_candidates": [
+        {
+          "xyxy": [
+            577.56,
+            500.07,
+            599.83,
+            520.74
+          ],
+          "class": ".",
+          "score": 0.6026
+        }
+      ],
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            517.69,
+            378.11,
+            602.45,
+            519.61
+          ],
+          "class": "5",
+          "score": 0.8114
+        },
+        {
+          "xyxy": [
+            613.71,
+            381.46,
+            683.33,
+            513.4
+          ],
+          "class": "7",
+          "score": 0.9044
+        },
+        {
+          "xyxy": [
+            577.56,
+            500.07,
+            599.83,
+            520.74
+          ],
+          "class": ".",
+          "score": 0.6026
+        }
+      ],
+      "rotation_degrees": 0,
+      "crop_readings": [
+        "5.7",
+        "5.7"
+      ],
+      "pipeline_version": 2,
+      "view_checks": [
+        {
+          "angle": 0,
+          "full_digits": "57",
+          "crop_readings": [
+            "5.7",
+            "5.7"
+          ]
+        },
+        {
+          "angle": 15,
+          "full_digits": "57",
+          "crop_readings": [
+            "5.7",
+            "5.7"
+          ]
+        },
+        {
+          "angle": -15,
+          "full_digits": "57",
+          "crop_readings": [
+            "5.7",
+            "5.7"
+          ]
+        }
+      ],
+      "decimal_policy": "detected_dot_and_two_crop_agreement; never inserted from value limits",
+      "unit": null,
+      "unit_source": null,
+      "range_check": {
+        "checked": false,
+        "maximum": null,
+        "profile": "common_meter_upper_limit",
+        "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+      },
+      "message": "Candidate reading detected; confirm the display unit before checking the measurement range."
+    },
+    {
+      "id": "65911fc2e0bb82294.jpg_e1080.webp",
+      "reading": "5.8",
+      "digits": "58",
+      "status": "candidate_needs_review",
+      "primary_digit_boxes": [
+        {
+          "xyxy": [
+            464.16,
+            403.22,
+            547.83,
+            605.84
+          ],
+          "class": "5",
+          "score": 0.7824
+        },
+        {
+          "xyxy": [
+            539.44,
+            402.01,
+            632.88,
+            607.81
+          ],
+          "class": "8",
+          "score": 0.7837
+        }
+      ],
+      "decimal_candidates": [
+        {
+          "xyxy": [
+            520.08,
+            578.18,
+            541.34,
+            601.54
+          ],
+          "class": ".",
+          "score": 0.5932
+        }
+      ],
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            464.16,
+            403.22,
+            547.83,
+            605.84
+          ],
+          "class": "5",
+          "score": 0.7824
+        },
+        {
+          "xyxy": [
+            539.44,
+            402.01,
+            632.88,
+            607.81
+          ],
+          "class": "8",
+          "score": 0.7837
+        },
+        {
+          "xyxy": [
+            520.08,
+            578.18,
+            541.34,
+            601.54
+          ],
+          "class": ".",
+          "score": 0.5932
+        }
+      ],
+      "rotation_degrees": 0,
+      "crop_readings": [
+        "5.8",
+        "5.8"
+      ],
+      "pipeline_version": 2,
+      "view_checks": [
+        {
+          "angle": 0,
+          "full_digits": "58",
+          "crop_readings": [
+            "5.8",
+            "5.8"
+          ]
+        },
+        {
+          "angle": -15,
+          "full_digits": "58",
+          "crop_readings": [
+            "5.8",
+            "5.8"
+          ]
+        },
+        {
+          "angle": -30,
+          "full_digits": "58",
+          "crop_readings": [
+            "58",
+            "58"
+          ]
+        }
+      ],
+      "decimal_policy": "detected_dot_and_two_crop_agreement; never inserted from value limits",
+      "unit": null,
+      "unit_source": null,
+      "range_check": {
+        "checked": false,
+        "maximum": null,
+        "profile": "common_meter_upper_limit",
+        "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+      },
+      "message": "Candidate reading detected; confirm the display unit before checking the measurement range."
+    },
+    {
+      "id": "OIP-C (2).webp",
+      "reading": null,
+      "unit": null,
+      "status": "uncertain_reading",
+      "digits": "",
+      "primary_digit_boxes": [],
+      "decimal_candidates": [],
+      "all_digit_boxes": [],
+      "note": "Digit and decimal boxes are model predictions; unit is not trained. Verify against the photo.",
+      "message": "Rotated or enlarged views disagree. Please provide a clearer photograph of a single device.",
+      "pipeline_version": 2,
+      "view_checks": [
+        {
+          "angle": 0,
+          "full_digits": "70",
+          "crop_readings": [
+            "70",
+            "7.0"
+          ]
+        },
+        {
+          "angle": 30,
+          "full_digits": "77",
+          "crop_readings": [
+            "7.0",
+            "7.0"
+          ]
+        },
+        {
+          "angle": 15,
+          "full_digits": "77",
+          "crop_readings": [
+            "7.0",
+            "7.0"
+          ]
+        }
+      ],
+      "decimal_policy": "detected_dot_and_two_crop_agreement; never inserted from value limits",
+      "unit_source": null,
+      "range_check": {
+        "checked": false,
+        "maximum": null,
+        "profile": "common_meter_upper_limit",
+        "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+      }
+    },
+    {
+      "id": "OIP-C.webp",
+      "reading": null,
+      "status": "no_reading",
+      "message": "No clear reading found. Please provide a close-up photograph of a single device display.",
+      "digits": "",
+      "all_digit_boxes": [],
+      "primary_digit_boxes": [],
+      "decimal_candidates": [],
+      "pipeline_version": 2,
+      "unit": null,
+      "unit_source": null,
+      "range_check": {
+        "checked": false,
+        "maximum": null,
+        "profile": "common_meter_upper_limit",
+        "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+      }
+    },
+    {
+      "id": "R-C.jpg",
+      "reading": null,
+      "status": "no_reading",
+      "message": "No clear reading found. Please provide a close-up photograph of a single device display.",
+      "digits": "",
+      "all_digit_boxes": [],
+      "primary_digit_boxes": [],
+      "decimal_candidates": [],
+      "pipeline_version": 2,
+      "unit": null,
+      "unit_source": null,
+      "range_check": {
+        "checked": false,
+        "maximum": null,
+        "profile": "common_meter_upper_limit",
+        "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+      }
+    }
+  ]
+}

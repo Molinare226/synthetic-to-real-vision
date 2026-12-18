@@ -1,0 +1,90 @@
+{
+  "health": {
+    "ok": true,
+    "model": "glucose_real_retinanet",
+    "checkpoint_epoch": 4
+  },
+  "real_image_http_status": 200,
+  "preview_decodes": true,
+  "invalid_image_http_status": 400,
+  "foreign_origin_http_status": 403,
+  "prediction": {
+    "reading": "5.7",
+    "unit": null,
+    "status": "candidate_needs_review",
+    "digits": "57",
+    "primary_digit_boxes": [
+      {
+        "xyxy": [
+          518.15,
+          379.35,
+          599.36,
+          519.1
+        ],
+        "class": "5",
+        "score": 0.9946
+      },
+      {
+        "xyxy": [
+          614.19,
+          384.68,
+          682.52,
+          513.27
+        ],
+        "class": "7",
+        "score": 0.9998
+      }
+    ],
+    "decimal_candidates": [
+      {
+        "xyxy": [
+          578.38,
+          498.56,
+          601.41,
+          524.69
+        ],
+        "class": ".",
+        "score": 0.7199
+      }
+    ],
+    "all_digit_boxes": [
+      {
+        "xyxy": [
+          614.19,
+          384.68,
+          682.52,
+          513.27
+        ],
+        "class": "7",
+        "score": 0.9998
+      },
+      {
+        "xyxy": [
+          518.15,
+          379.35,
+          599.36,
+          519.1
+        ],
+        "class": "5",
+        "score": 0.9946
+      },
+      {
+        "xyxy": [
+          578.38,
+          498.56,
+          601.41,
+          524.69
+        ],
+        "class": ".",
+        "score": 0.7199
+      }
+    ],
+    "note": "Digit and decimal boxes are model predictions; unit is not trained. Verify against the photo.",
+    "latency_ms": 987.2,
+    "image_size": [
+      1080,
+      1080
+    ],
+    "model": "glucose_real_retinanet"
+  }
+}

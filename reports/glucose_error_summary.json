@@ -1,0 +1,143 @@
+{
+  "counts": {
+    "no_reading": 6,
+    "digit_string_difference": 5,
+    "decimal_only_string_difference": 8
+  },
+  "caveat": "String comparisons only. Label errors may remain; no test label was changed after evaluation.",
+  "failures": [
+    {
+      "id": "test/0",
+      "source_stem": "mg_733_jpg",
+      "target": "89",
+      "prediction": null,
+      "error_category": "no_reading"
+    },
+    {
+      "id": "test/6",
+      "source_stem": "mg_724_jpg",
+      "target": "109",
+      "prediction": null,
+      "error_category": "no_reading"
+    },
+    {
+      "id": "test/14",
+      "source_stem": "mmol_372_jpg",
+      "target": "5.8",
+      "prediction": "5.88",
+      "error_category": "digit_string_difference"
+    },
+    {
+      "id": "test/24",
+      "source_stem": "mg_972_jpg",
+      "target": "108",
+      "prediction": null,
+      "error_category": "no_reading"
+    },
+    {
+      "id": "test/38",
+      "source_stem": "mg_195_jpg",
+      "target": "94",
+      "prediction": "9.4",
+      "error_category": "decimal_only_string_difference"
+    },
+    {
+      "id": "test/40",
+      "source_stem": "mg_217_jpg",
+      "target": "87",
+      "prediction": "83",
+      "error_category": "digit_string_difference"
+    },
+    {
+      "id": "test/48",
+      "source_stem": "mmol_264_jpg",
+      "target": "12.2",
+      "prediction": null,
+      "error_category": "no_reading"
+    },
+    {
+      "id": "test/54",
+      "source_stem": "mmol_343_jpg",
+      "target": ".53",
+      "prediction": "53",
+      "error_category": "decimal_only_string_difference"
+    },
+    {
+      "id": "test/86",
+      "source_stem": "mmol_345_jpg",
+      "target": "3.7",
+      "prediction": null,
+      "error_category": "no_reading"
+    },
+    {
+      "id": "test/88",
+      "source_stem": "mg_80_jpg",
+      "target": "140",
+      "prediction": "400",
+      "error_category": "digit_string_difference"
+    },
+    {
+      "id": "test/90",
+      "source_stem": "mmol_260_jpg",
+      "target": "6.8",
+      "prediction": null,
+      "error_category": "no_reading"
+    },
+    {
+      "id": "test/97",
+      "source_stem": "mmol_318_jpg",
+      "target": "5.8",
+      "prediction": "58",
+      "error_category": "decimal_only_string_difference"
+    },
+    {
+      "id": "test/98",
+      "source_stem": "mmol_414_jpg",
+      "target": "5.8",
+      "prediction": "58",
+      "error_category": "decimal_only_string_difference"
+    },
+    {
+      "id": "test/101",
+      "source_stem": "mg_1009_jpg",
+      "target": "146",
+      "prediction": "106",
+      "error_category": "digit_string_difference"
+    },
+    {
+      "id": "test/105",
+      "source_stem": "mmol_421_jpg",
+      "target": "5.8",
+      "prediction": "58",
+      "error_category": "decimal_only_string_difference"
+    },
+    {
+      "id": "test/109",
+      "source_stem": "mmol_278_jpg",
+      "target": "9.2",
+      "prediction": "92",
+      "error_category": "decimal_only_string_difference"
+    },
+    {
+      "id": "test/134",
+      "source_stem": "mmol_276_jpg",
+      "target": "5.8",
+      "prediction": "55.8",
+      "error_category": "digit_string_difference"
+    },
+    {
+      "id": "test/142",
+      "source_stem": "mmol_324_jpg",
+      "target": "12.0",
+      "prediction": "120",
+      "error_category": "decimal_only_string_difference"
+    },
+    {
+      "id": "test/155",
+      "source_stem": "mmol_221_jpg",
+      "target": "17.6",
+      "prediction": "176",
+      "error_category": "decimal_only_string_difference"
+    }
+  ]
+}

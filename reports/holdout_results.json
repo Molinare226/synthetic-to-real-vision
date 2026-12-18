@@ -1,0 +1,1613 @@
+{
+  "protocol": "Frozen grouped capture/reading-proxy holdout, not verified device-disjoint DG",
+  "manifest_sha256": "fc3d0608138b19919869f1e5e126e973ae6419b4afd76b585412d279e92d70be",
+  "checkpoints": {
+    "detector": "a74cd2abecd08d2d5393326ddc90ee21272e70433b6f4a5be2c5da57be42c1db",
+    "cnn": "d731e62f4b971ab0f9e6d7c2fe38743e4b97c6b304e18f92a8a0a17225e690a6",
+    "vit": "9dc956274ef13b650015fc7ab4b7f0d4c0c4eab120ad47ea77ee5bf988bfd4b2"
+  },
+  "test_images": 27,
+  "test_groups": 16,
+  "detector": {
+    "top1_recall_iou50": 1.0,
+    "mean_iou": 0.8953765002727487,
+    "score_threshold": 0.3
+  },
+  "models": {
+    "cnn": {
+      "oracle_crop": {
+        "count": 27,
+        "exact": 0.5555555555555556,
+        "cer": 0.08743169398907104,
+        "character_errors": 16,
+        "characters": 183
+      },
+      "end_to_end": {
+        "count": 27,
+        "exact": 0.48148148148148145,
+        "cer": 0.1092896174863388,
+        "character_errors": 20,
+        "characters": 183
+      },
+      "latency_ms_median": 118.9126999815926,
+      "latency_ms_mean": 115.57925556337943,
+      "failed_ids": [
+        "13",
+        "19",
+        "37",
+        "49",
+        "77",
+        "80",
+        "81",
+        "93",
+        "98",
+        "110",
+        "124",
+        "129",
+        "143",
+        "147"
+      ]
+    },
+    "vit": {
+      "oracle_crop": {
+        "count": 27,
+        "exact": 0.0,
+        "cer": 0.5191256830601093,
+        "character_errors": 95,
+        "characters": 183
+      },
+      "end_to_end": {
+        "count": 27,
+        "exact": 0.0,
+        "cer": 0.5300546448087432,
+        "character_errors": 97,
+        "characters": 183
+      },
+      "latency_ms_median": 121.31099996622652,
+      "latency_ms_mean": 118.70521852418918,
+      "failed_ids": [
+        "10",
+        "13",
+        "17",
+        "19",
+        "30",
+        "32",
+        "36",
+        "37",
+        "46",
+        "49",
+        "67",
+        "71",
+        "73",
+        "74",
+        "77",
+        "80",
+        "81",
+        "93",
+        "98",
+        "110",
+        "124",
+        "129",
+        "139",
+        "141",
+        "143",
+        "147",
+        "157"
+      ]
+    }
+  },
+  "samples": [
+    {
+      "id": "10",
+      "group_id": "capture_proxy_10",
+      "path": "data/raw/yuva_eb/RAW IMAGES/1)Day Light/10.JPG",
+      "target": "7014.1",
+      "target_box": [
+        810.0,
+        662.0,
+        1882.0,
+        1058.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "7014.1",
+          "box_xyxy": [
+            834.7329711914062,
+            671.5048828125,
+            1892.463134765625,
+            1043.6812744140625
+          ],
+          "detector_score": 0.9848971962928772,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 101.99070000089705,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "7014.1",
+          "iou": 0.9098097224716749
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "1014.9",
+          "box_xyxy": [
+            834.7329711914062,
+            671.5048828125,
+            1892.463134765625,
+            1043.6812744140625
+          ],
+          "detector_score": 0.9848971962928772,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 159.95940007269382,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "70714.6",
+          "iou": 0.9098097224716749
+        }
+      }
+    },
+    {
+      "id": "13",
+      "group_id": "capture_proxy_13",
+      "path": "data/raw/yuva_eb/RAW IMAGES/1)Day Light/13.JPG",
+      "target": "1957.0",
+      "target_box": [
+        1283.0,
+        449.0,
+        2251.0,
+        871.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "19570.07",
+          "box_xyxy": [
+            1231.644775390625,
+            450.28497314453125,
+            2281.01416015625,
+            907.063232421875
+          ],
+          "detector_score": 0.9997041821479797,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 53.54090000037104,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "1957.0",
+          "iou": 0.847430395076222
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "151.9",
+          "box_xyxy": [
+            1231.644775390625,
+            450.28497314453125,
+            2281.01416015625,
+            907.063232421875
+          ],
+          "detector_score": 0.9997041821479797,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 165.08970002178103,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "1961.9",
+          "iou": 0.847430395076222
+        }
+      }
+    },
+    {
+      "id": "17",
+      "group_id": "capture_proxy_17",
+      "path": "data/raw/yuva_eb/RAW IMAGES/1)Day Light/17.JPG",
+      "target": "3937.9",
+      "target_box": [
+        1116.0,
+        398.0,
+        2272.0,
+        863.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "3937.9",
+          "box_xyxy": [
+            1111.078369140625,
+            406.79248046875,
+            2274.632568359375,
+            850.1145629882812
+          ],
+          "detector_score": 0.9998791217803955,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 60.94260001555085,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "3937.9",
+          "iou": 0.9474779133735342
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "259501.9",
+          "box_xyxy": [
+            1111.078369140625,
+            406.79248046875,
+            2274.632568359375,
+            850.1145629882812
+          ],
+          "detector_score": 0.9998791217803955,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 140.62039996497333,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "5591.2",
+          "iou": 0.9474779133735342
+        }
+      }
+    },
+    {
+      "id": "19",
+      "group_id": "capture_proxy_19",
+      "path": "data/raw/yuva_eb/RAW IMAGES/1)Day Light/19.JPG",
+      "target": "1573.1",
+      "target_box": [
+        528.0,
+        668.0,
+        1768.0,
+        1129.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "1573.7",
+          "box_xyxy": [
+            580.218994140625,
+            667.0545043945312,
+            1789.82470703125,
+            1126.3375244140625
+          ],
+          "detector_score": 0.999826967716217,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 159.8610000219196,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "1573.1",
+          "iou": 0.934140313402508
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "4978.7",
+          "box_xyxy": [
+            580.218994140625,
+            667.0545043945312,
+            1789.82470703125,
+            1126.3375244140625
+          ],
+          "detector_score": 0.999826967716217,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 69.63080004788935,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "14979.7",
+          "iou": 0.934140313402508
+        }
+      }
+    },
+    {
+      "id": "30",
+      "group_id": "capture_proxy_17",
+      "path": "data/raw/yuva_eb/RAW IMAGES/1)Day Light/30.JPG",
+      "target": "3939.3",
+      "target_box": [
+        1243.0,
+        348.0,
+        2362.0,
+        768.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "3939.3",
+          "box_xyxy": [
+            1267.1148681640625,
+            343.9066162109375,
+            2360.29638671875,
+            755.8209228515625
+          ],
+          "detector_score": 0.9998955726623535,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 84.27620003931224,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "3939.3",
+          "iou": 0.9396517538216307
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "626.8",
+          "box_xyxy": [
+            1267.1148681640625,
+            343.9066162109375,
+            2360.29638671875,
+            755.8209228515625
+          ],
+          "detector_score": 0.9998955726623535,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 127.72310001309961,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "666.8",
+          "iou": 0.9396517538216307
+        }
+      }
+    },
+    {
+      "id": "32",
+      "group_id": "capture_proxy_32",
+      "path": "data/raw/yuva_eb/RAW IMAGES/1)Day Light/32.JPG",
+      "target": "1809.5",
+      "target_box": [
+        430.0,
+        515.0,
+        1731.0,
+        1064.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "1809.5",
+          "box_xyxy": [
+            435.53167724609375,
+            554.527587890625,
+            1689.9384765625,
+            1060.7095947265625
+          ],
+          "detector_score": 0.9999932050704956,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 59.87469991669059,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "1809.5",
+          "iou": 0.8889871054304922
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "105.3",
+          "box_xyxy": [
+            435.53167724609375,
+            554.527587890625,
+            1689.9384765625,
+            1060.7095947265625
+          ],
+          "detector_score": 0.9999932050704956,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 65.57450001128018,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "1059.2",
+          "iou": 0.8889871054304922
+        }
+      }
+    },
+    {
+      "id": "36",
+      "group_id": "capture_proxy_36",
+      "path": "data/raw/yuva_eb/RAW IMAGES/1)Day Light/36.JPG",
+      "target": "1025.0",
+      "target_box": [
+        670.0,
+        771.0,
+        1787.0,
+        1214.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "1025.0",
+          "box_xyxy": [
+            682.8275146484375,
+            760.7272338867188,
+            1805.1275634765625,
+            1221.088134765625
+          ],
+          "detector_score": 0.9998557567596436,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 59.6582000143826,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "1025.0",
+          "iou": 0.9364458391102601
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "10925.8",
+          "box_xyxy": [
+            682.8275146484375,
+            760.7272338867188,
+            1805.1275634765625,
+            1221.088134765625
+          ],
+          "detector_score": 0.9998557567596436,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 77.07419991493225,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "1025.7",
+          "iou": 0.9364458391102601
+        }
+      }
+    },
+    {
+      "id": "37",
+      "group_id": "capture_proxy_37",
+      "path": "data/raw/yuva_eb/RAW IMAGES/1)Day Light/37.JPG",
+      "target": "00414.4",
+      "target_box": [
+        195.0,
+        781.0,
+        2037.0,
+        1367.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "00414.9",
+          "box_xyxy": [
+            173.8193359375,
+            797.138671875,
+            1988.8037109375,
+            1335.654296875
+          ],
+          "detector_score": 0.9997270703315735,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 61.73389998730272,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "00414.9",
+          "iou": 0.8855658978335034
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "005414.",
+          "box_xyxy": [
+            173.8193359375,
+            797.138671875,
+            1988.8037109375,
+            1335.654296875
+          ],
+          "detector_score": 0.9997270703315735,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 66.54810009058565,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "00514.1",
+          "iou": 0.8855658978335034
+        }
+      }
+    },
+    {
+      "id": "46",
+      "group_id": "capture_proxy_46",
+      "path": "data/raw/yuva_eb/RAW IMAGES/1)Day Light/46.JPG",
+      "target": "4981.3",
+      "target_box": [
+        1087.0,
+        449.0,
+        2209.0,
+        855.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "4981.3",
+          "box_xyxy": [
+            1018.0202026367188,
+            435.37890625,
+            2200.049560546875,
+            863.0841064453125
+          ],
+          "detector_score": 0.9999239444732666,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 63.98890004493296,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "4981.3",
+          "iou": 0.8874773424856888
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "17461.8",
+          "box_xyxy": [
+            1018.0202026367188,
+            435.37890625,
+            2200.049560546875,
+            863.0841064453125
+          ],
+          "detector_score": 0.9999239444732666,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 101.57699999399483,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "641.2",
+          "iou": 0.8874773424856888
+        }
+      }
+    },
+    {
+      "id": "49",
+      "group_id": "capture_proxy_49",
+      "path": "data/raw/yuva_eb/RAW IMAGES/1)Day Light/49.jpg",
+      "target": "008701.3",
+      "target_box": [
+        63.0,
+        105.0,
+        963.0,
+        333.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "008701.8",
+          "box_xyxy": [
+            73.46585083007812,
+            110.51473236083984,
+            963.5809326171875,
+            332.16619873046875
+          ],
+          "detector_score": 0.9626822471618652,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 33.54899992700666,
+          "image_size": [
+            1151,
+            379
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "008701.8",
+          "iou": 0.9602480634687393
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "002310.9",
+          "box_xyxy": [
+            73.46585083007812,
+            110.51473236083984,
+            963.5809326171875,
+            332.16619873046875
+          ],
+          "detector_score": 0.9626822471618652,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 35.63539998140186,
+          "image_size": [
+            1151,
+            379
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "002101..9",
+          "iou": 0.9602480634687393
+        }
+      }
+    },
+    {
+      "id": "67",
+      "group_id": "capture_proxy_67",
+      "path": "data/raw/yuva_eb/RAW IMAGES/2)Night/67.JPG",
+      "target": "3671.1",
+      "target_box": [
+        1029.0,
+        288.0,
+        2241.0,
+        715.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "3671.1",
+          "box_xyxy": [
+            1081.289794921875,
+            273.46771240234375,
+            2257.333740234375,
+            749.4234008789062
+          ],
+          "detector_score": 0.9963807463645935,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 59.59060008171946,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "3671.1",
+          "iou": 0.8507466280336774
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "53311.7",
+          "box_xyxy": [
+            1081.289794921875,
+            273.46771240234375,
+            2257.333740234375,
+            749.4234008789062
+          ],
+          "detector_score": 0.9963807463645935,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 129.21679997816682,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "5671.7",
+          "iou": 0.8507466280336774
+        }
+      }
+    },
+    {
+      "id": "71",
+      "group_id": "capture_proxy_71",
+      "path": "data/raw/yuva_eb/RAW IMAGES/2)Night/71.JPG",
+      "target": "01974.6",
+      "target_box": [
+        372.0,
+        435.0,
+        1948.0,
+        895.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "01974.6",
+          "box_xyxy": [
+            353.7252197265625,
+            419.25634765625,
+            1898.6602783203125,
+            904.9019165039062
+          ],
+          "detector_score": 0.9998589754104614,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 128.12969996593893,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "01974.6",
+          "iou": 0.9085063568425074
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "01374.",
+          "box_xyxy": [
+            353.7252197265625,
+            419.25634765625,
+            1898.6602783203125,
+            904.9019165039062
+          ],
+          "detector_score": 0.9998589754104614,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 207.4866999173537,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "013794.6",
+          "iou": 0.9085063568425074
+        }
+      }
+    },
+    {
+      "id": "73",
+      "group_id": "capture_proxy_73",
+      "path": "data/raw/yuva_eb/RAW IMAGES/2)Night/73.JPG",
+      "target": "02932.6",
+      "target_box": [
+        428.0,
+        536.0,
+        1969.0,
+        1019.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "02932.6",
+          "box_xyxy": [
+            420.3709716796875,
+            494.2753601074219,
+            1971.0045166015625,
+            1024.1466064453125
+          ],
+          "detector_score": 0.9999432563781738,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 184.82930003665388,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "02932.6",
+          "iou": 0.9058791035035595
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "03332.7",
+          "box_xyxy": [
+            420.3709716796875,
+            494.2753601074219,
+            1971.0045166015625,
+            1024.1466064453125
+          ],
+          "detector_score": 0.9999432563781738,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 111.5427000913769,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "0353322.0",
+          "iou": 0.9058791035035595
+        }
+      }
+    },
+    {
+      "id": "74",
+      "group_id": "capture_proxy_74",
+      "path": "data/raw/yuva_eb/RAW IMAGES/2)Night/74.JPG",
+      "target": "000542.8",
+      "target_box": [
+        106.0,
+        362.0,
+        2048.0,
+        874.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "000542.8",
+          "box_xyxy": [
+            117.9117431640625,
+            346.1462097167969,
+            2031.2879638671875,
+            884.184326171875
+          ],
+          "detector_score": 0.9931240677833557,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 168.54770004283637,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "000542.8",
+          "iou": 0.9382486717696596
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "0054.0",
+          "box_xyxy": [
+            117.9117431640625,
+            346.1462097167969,
+            2031.2879638671875,
+            884.184326171875
+          ],
+          "detector_score": 0.9931240677833557,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 124.49789990205318,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "00052423.7",
+          "iou": 0.9382486717696596
+        }
+      }
+    },
+    {
+      "id": "77",
+      "group_id": "capture_proxy_74",
+      "path": "data/raw/yuva_eb/RAW IMAGES/2)Night/77.JPG",
+      "target": "000542.8",
+      "target_box": [
+        232.0,
+        391.0,
+        2140.0,
+        903.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "000542.9",
+          "box_xyxy": [
+            215.86236572265625,
+            365.5196533203125,
+            2105.303466796875,
+            884.3455810546875
+          ],
+          "detector_score": 0.9985823631286621,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 154.18339997995645,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "000542.9",
+          "iou": 0.8946612318836303
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "00242.7",
+          "box_xyxy": [
+            215.86236572265625,
+            365.5196533203125,
+            2105.303466796875,
+            884.3455810546875
+          ],
+          "detector_score": 0.9985823631286621,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 166.0680000204593,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "000324.7",
+          "iou": 0.8946612318836303
+        }
+      }
+    },
+    {
+      "id": "80",
+      "group_id": "capture_proxy_80",
+      "path": "data/raw/yuva_eb/RAW IMAGES/2)Night/80.JPG",
+      "target": "003310.0",
+      "target_box": [
+        84.0,
+        509.0,
+        1763.0,
+        963.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "00330.0",
+          "box_xyxy": [
+            19.71630859375,
+            531.5645751953125,
+            1724.49267578125,
+            984.8480834960938
+          ],
+          "detector_score": 0.9991663694381714,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 116.86379997991025,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "00330.0",
+          "iou": 0.8555693808929217
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "002591.",
+          "box_xyxy": [
+            19.71630859375,
+            531.5645751953125,
+            1724.49267578125,
+            984.8480834960938
+          ],
+          "detector_score": 0.9991663694381714,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 177.889300044626,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "005510.1",
+          "iou": 0.8555693808929217
+        }
+      }
+    },
+    {
+      "id": "81",
+      "group_id": "capture_proxy_80",
+      "path": "data/raw/yuva_eb/RAW IMAGES/2)Night/81.JPG",
+      "target": "003310.0",
+      "target_box": [
+        119.0,
+        496.0,
+        1707.0,
+        921.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "00330.0",
+          "box_xyxy": [
+            115.24102783203125,
+            505.3945007324219,
+            1729.14453125,
+            919.0020141601562
+          ],
+          "detector_score": 0.9989892840385437,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 222.00070007238537,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "00330.0",
+          "iou": 0.957986334579903
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "005510.0",
+          "box_xyxy": [
+            115.24102783203125,
+            505.3945007324219,
+            1729.14453125,
+            919.0020141601562
+          ],
+          "detector_score": 0.9989892840385437,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 140.99849993363023,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "0055210.0",
+          "iou": 0.957986334579903
+        }
+      }
+    },
+    {
+      "id": "93",
+      "group_id": "capture_proxy_93",
+      "path": "data/raw/yuva_eb/RAW IMAGES/2)Night/93.jpg",
+      "target": "010555.1",
+      "target_box": [
+        155.0,
+        343.0,
+        1332.0,
+        653.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "01055.7",
+          "box_xyxy": [
+            139.3778076171875,
+            361.85693359375,
+            1297.2891845703125,
+            649.87158203125
+          ],
+          "detector_score": 0.9895949363708496,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 140.88259998243302,
+          "image_size": [
+            1552,
+            873
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "010555.9",
+          "iou": 0.890696413601353
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "01053.",
+          "box_xyxy": [
+            139.3778076171875,
+            361.85693359375,
+            1297.2891845703125,
+            649.87158203125
+          ],
+          "detector_score": 0.9895949363708496,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 89.58779997192323,
+          "image_size": [
+            1552,
+            873
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "010553.4",
+          "iou": 0.890696413601353
+        }
+      }
+    },
+    {
+      "id": "98",
+      "group_id": "capture_proxy_49",
+      "path": "data/raw/yuva_eb/RAW IMAGES/2)Night/98.jpg",
+      "target": "008701.3",
+      "target_box": [
+        271.0,
+        224.0,
+        1305.0,
+        499.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "00870.1",
+          "box_xyxy": [
+            244.9481964111328,
+            224.94635009765625,
+            1252.9267578125,
+            488.8670654296875
+          ],
+          "detector_score": 0.9851306080818176,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 71.54320005793124,
+          "image_size": [
+            1552,
+            873
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "008701.8",
+          "iou": 0.8898627141927404
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "0024.3",
+          "box_xyxy": [
+            244.9481964111328,
+            224.94635009765625,
+            1252.9267578125,
+            488.8670654296875
+          ],
+          "detector_score": 0.9851306080818176,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 151.53570007532835,
+          "image_size": [
+            1552,
+            873
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "0061.6",
+          "iou": 0.8898627141927404
+        }
+      }
+    },
+    {
+      "id": "110",
+      "group_id": "capture_proxy_13",
+      "path": "data/raw/yuva_eb/RAW IMAGES/3)Tilted/110.JPG",
+      "target": "1957.0",
+      "target_box": [
+        937.0,
+        388.0,
+        1966.0,
+        937.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "1957.7",
+          "box_xyxy": [
+            949.2380981445312,
+            373.944091796875,
+            1973.972412109375,
+            946.8223876953125
+          ],
+          "detector_score": 0.999948263168335,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 217.9293999215588,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "1957.7",
+          "iou": 0.940103620669112
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "4540.1",
+          "box_xyxy": [
+            949.2380981445312,
+            373.944091796875,
+            1973.972412109375,
+            946.8223876953125
+          ],
+          "detector_score": 0.999948263168335,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 105.30300007667392,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "451.9",
+          "iou": 0.940103620669112
+        }
+      }
+    },
+    {
+      "id": "124",
+      "group_id": "capture_proxy_17",
+      "path": "data/raw/yuva_eb/RAW IMAGES/3)Tilted/124.JPG",
+      "target": "3937.9",
+      "target_box": [
+        945.0,
+        380.0,
+        1974.0,
+        1079.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": ".9",
+          "box_xyxy": [
+            997.9856567382812,
+            396.3595275878906,
+            2050.90478515625,
+            1125.42041015625
+          ],
+          "detector_score": 0.9996522665023804,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 137.12820003274828,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": ".5",
+          "iou": 0.8118807427049498
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "70.83",
+          "box_xyxy": [
+            997.9856567382812,
+            396.3595275878906,
+            2050.90478515625,
+            1125.42041015625
+          ],
+          "detector_score": 0.9996522665023804,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 121.31099996622652,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "4290.8",
+          "iou": 0.8118807427049498
+        }
+      }
+    },
+    {
+      "id": "129",
+      "group_id": "capture_proxy_19",
+      "path": "data/raw/yuva_eb/RAW IMAGES/3)Tilted/129.JPG",
+      "target": "1573.1",
+      "target_box": [
+        596.0,
+        599.0,
+        1449.0,
+        1011.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "1573.",
+          "box_xyxy": [
+            534.5621948242188,
+            574.7763061523438,
+            1519.636962890625,
+            1035.8023681640625
+          ],
+          "detector_score": 0.999226450920105,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 169.0579999703914,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "1573.7",
+          "iou": 0.7738407134379869
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "6.2",
+          "box_xyxy": [
+            534.5621948242188,
+            574.7763061523438,
+            1519.636962890625,
+            1035.8023681640625
+          ],
+          "detector_score": 0.999226450920105,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 127.30960000772029,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "675.2",
+          "iou": 0.7738407134379869
+        }
+      }
+    },
+    {
+      "id": "139",
+      "group_id": "capture_proxy_36",
+      "path": "data/raw/yuva_eb/RAW IMAGES/3)Tilted/139.JPG",
+      "target": "1025.0",
+      "target_box": [
+        628.0,
+        665.0,
+        1681.0,
+        1169.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "1025.0",
+          "box_xyxy": [
+            607.1206665039062,
+            657.3560791015625,
+            1704.636474609375,
+            1160.8427734375
+          ],
+          "detector_score": 0.9999953508377075,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 158.38809998240322,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "1025.0",
+          "iou": 0.9304106857963305
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "102.8",
+          "box_xyxy": [
+            607.1206665039062,
+            657.3560791015625,
+            1704.636474609375,
+            1160.8427734375
+          ],
+          "detector_score": 0.9999953508377075,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 105.22120003588498,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "122.8",
+          "iou": 0.9304106857963305
+        }
+      }
+    },
+    {
+      "id": "141",
+      "group_id": "capture_proxy_141",
+      "path": "data/raw/yuva_eb/RAW IMAGES/3)Tilted/141.JPG",
+      "target": "10987.2",
+      "target_box": [
+        852.0,
+        409.0,
+        2225.0,
+        1053.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "10987.2",
+          "box_xyxy": [
+            864.8213500976562,
+            419.67279052734375,
+            2169.736572265625,
+            1046.506103515625
+          ],
+          "detector_score": 0.9999727010726929,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 128.10080009512603,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "10987.2",
+          "iou": 0.925077166878969
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "151.8",
+          "box_xyxy": [
+            864.8213500976562,
+            419.67279052734375,
+            2169.736572265625,
+            1046.506103515625
+          ],
+          "detector_score": 0.9999727010726929,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 133.08679999317974,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "166671.7",
+          "iou": 0.925077166878969
+        }
+      }
+    },
+    {
+      "id": "143",
+      "group_id": "capture_proxy_46",
+      "path": "data/raw/yuva_eb/RAW IMAGES/3)Tilted/143.JPG",
+      "target": "4981.3",
+      "target_box": [
+        1011.0,
+        367.0,
+        2127.0,
+        892.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "4981.7",
+          "box_xyxy": [
+            999.242431640625,
+            400.0753173828125,
+            2164.01025390625,
+            882.4098510742188
+          ],
+          "detector_score": 0.9999562501907349,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 146.44969999790192,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "4981.3",
+          "iou": 0.8832713325759434
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "791.2",
+          "box_xyxy": [
+            999.242431640625,
+            400.0753173828125,
+            2164.01025390625,
+            882.4098510742188
+          ],
+          "detector_score": 0.9999562501907349,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 109.27460005041212,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "7291.9",
+          "iou": 0.8832713325759434
+        }
+      }
+    },
+    {
+      "id": "147",
+      "group_id": "capture_proxy_49",
+      "path": "data/raw/yuva_eb/RAW IMAGES/3)Tilted/147.jpg",
+      "target": "008701.3",
+      "target_box": [
+        74.0,
+        124.0,
+        937.0,
+        420.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "008701.8",
+          "box_xyxy": [
+            69.94087219238281,
+            117.59130096435547,
+            1010.15234375,
+            409.32098388671875
+          ],
+          "detector_score": 0.9984757304191589,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 58.685900061391294,
+          "image_size": [
+            1129,
+            485
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "008701.8",
+          "iou": 0.8685322577539442
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "003404.9",
+          "box_xyxy": [
+            69.94087219238281,
+            117.59130096435547,
+            1010.15234375,
+            409.32098388671875
+          ],
+          "detector_score": 0.9984757304191589,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 79.76719993166625,
+          "image_size": [
+            1129,
+            485
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "0634404.9",
+          "iou": 0.8685322577539442
+        }
+      }
+    },
+    {
+      "id": "157",
+      "group_id": "capture_proxy_37",
+      "path": "data/raw/yuva_eb/RAW IMAGES/4)Blurred/157.JPG",
+      "target": "00414.4",
+      "target_box": [
+        251.0,
+        789.0,
+        2093.0,
+        1333.0
+      ],
+      "models": {
+        "cnn": {
+          "model": "cnn",
+          "reading": "00414.4",
+          "box_xyxy": [
+            265.65399169921875,
+            810.1206665039062,
+            2021.51708984375,
+            1273.893798828125
+          ],
+          "detector_score": 0.9994631409645081,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 118.9126999815926,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "00414.",
+          "iou": 0.8126578057727737
+        },
+        "vit": {
+          "model": "vit",
+          "reading": "00415.1",
+          "box_xyxy": [
+            265.65399169921875,
+            810.1206665039062,
+            2021.51708984375,
+            1273.893798828125
+          ],
+          "detector_score": 0.9994631409645081,
+          "detector_threshold": 0.3,
+          "status": "reading_unverified",
+          "latency_ms": 115.51150004379451,
+          "image_size": [
+            2560,
+            1440
+          ],
+          "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation.",
+          "oracle_prediction": "00541.7",
+          "iou": 0.8126578057727737
+        }
+      }
+    }
+  ]
+}

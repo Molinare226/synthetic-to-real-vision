@@ -1,0 +1,135 @@
+{
+  "health": {
+    "ok": true,
+    "model": "glucose_real_retinanet",
+    "pipeline_version": 2,
+    "checkpoint_epoch": 1,
+    "maximums": {
+      "mmol/L": 33.3,
+      "mg/dL": 600.0
+    }
+  },
+  "real_image_http_status": 200,
+  "preview_decodes": true,
+  "invalid_image_http_status": 400,
+  "foreign_origin_http_status": 403,
+  "prediction": {
+    "reading": "5.7",
+    "digits": "57",
+    "status": "candidate_needs_review",
+    "primary_digit_boxes": [
+      {
+        "xyxy": [
+          517.69,
+          378.11,
+          602.45,
+          519.61
+        ],
+        "class": "5",
+        "score": 0.8114
+      },
+      {
+        "xyxy": [
+          613.71,
+          381.46,
+          683.33,
+          513.4
+        ],
+        "class": "7",
+        "score": 0.9044
+      }
+    ],
+    "decimal_candidates": [
+      {
+        "xyxy": [
+          577.56,
+          500.07,
+          599.83,
+          520.74
+        ],
+        "class": ".",
+        "score": 0.6026
+      }
+    ],
+    "all_digit_boxes": [
+      {
+        "xyxy": [
+          517.69,
+          378.11,
+          602.45,
+          519.61
+        ],
+        "class": "5",
+        "score": 0.8114
+      },
+      {
+        "xyxy": [
+          613.71,
+          381.46,
+          683.33,
+          513.4
+        ],
+        "class": "7",
+        "score": 0.9044
+      },
+      {
+        "xyxy": [
+          577.56,
+          500.07,
+          599.83,
+          520.74
+        ],
+        "class": ".",
+        "score": 0.6026
+      }
+    ],
+    "rotation_degrees": 0,
+    "crop_readings": [
+      "5.7",
+      "5.7"
+    ],
+    "pipeline_version": 2,
+    "view_checks": [
+      {
+        "angle": 0,
+        "full_digits": "57",
+        "crop_readings": [
+          "5.7",
+          "5.7"
+        ]
+      },
+      {
+        "angle": 15,
+        "full_digits": "57",
+        "crop_readings": [
+          "5.7",
+          "5.7"
+        ]
+      },
+      {
+        "angle": -15,
+        "full_digits": "57",
+        "crop_readings": [
+          "5.7",
+          "5.7"
+        ]
+      }
+    ],
+    "decimal_policy": "detected_dot_and_two_crop_agreement; never inserted from value limits",
+    "unit": null,
+    "unit_source": null,
+    "range_check": {
+      "checked": false,
+      "maximum": null,
+      "profile": "common_meter_upper_limit",
+      "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+    },
+    "message": "Candidate reading detected; confirm the display unit before checking the measurement range.",
+    "latency_ms": 3161.5,
+    "image_size": [
+      1080,
+      1080
+    ],
+    "model": "glucose_real_retinanet"
+  }
+}

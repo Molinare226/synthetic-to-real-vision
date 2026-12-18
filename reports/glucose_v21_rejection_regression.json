@@ -1,0 +1,117 @@
+{
+  "retested_previous_rejections": 10,
+  "recovered_correct": 1,
+  "new_wrong_acceptances": 0,
+  "previous_multi_still_rejected": true,
+  "multi_controls_passed": 4,
+  "multi_controls_total": 4,
+  "scope": "Targeted regression only, not a fresh full benchmark; annotated strings may contain errors.",
+  "rows": [
+    {
+      "id": "val/34",
+      "target": "118",
+      "before_status": "uncertain_reading",
+      "reading": null,
+      "status": "uncertain_reading",
+      "reading_verification": null
+    },
+    {
+      "id": "val/37",
+      "target": "92",
+      "before_status": "uncertain_reading",
+      "reading": null,
+      "status": "uncertain_reading",
+      "reading_verification": null
+    },
+    {
+      "id": "val/180",
+      "target": "88",
+      "before_status": "uncertain_reading",
+      "reading": null,
+      "status": "uncertain_reading",
+      "reading_verification": null
+    },
+    {
+      "id": "val/185",
+      "target": "130",
+      "before_status": "uncertain_reading",
+      "reading": null,
+      "status": "uncertain_reading",
+      "reading_verification": null
+    },
+    {
+      "id": "val/242",
+      "target": "5.8",
+      "before_status": "uncertain_reading",
+      "reading": null,
+      "status": "uncertain_reading",
+      "reading_verification": null
+    },
+    {
+      "id": "test/6",
+      "target": "109",
+      "before_status": "uncertain_reading",
+      "reading": null,
+      "status": "uncertain_reading",
+      "reading_verification": null
+    },
+    {
+      "id": "test/36",
+      "target": "125",
+      "before_status": "multiple_devices",
+      "reading": null,
+      "status": "multiple_devices",
+      "reading_verification": null
+    },
+    {
+      "id": "test/43",
+      "target": "102",
+      "before_status": "uncertain_reading",
+      "reading": "102",
+      "status": "candidate_needs_review",
+      "reading_verification": "cross_view_crop_consensus"
+    },
+    {
+      "id": "test/51",
+      "target": "10.0",
+      "before_status": "uncertain_reading",
+      "reading": null,
+      "status": "uncertain_reading",
+      "reading_verification": null
+    },
+    {
+      "id": "test/101",
+      "target": "146",
+      "before_status": "uncertain_reading",
+      "reading": null,
+      "status": "uncertain_reading",
+      "reading_verification": null
+    }
+  ],
+  "multi_controls": [
+    {
+      "variant": "original",
+      "reading": null,
+      "status": "multiple_devices",
+      "message": "Please provide a single device."
+    },
+    {
+      "variant": "rotate_minus_10",
+      "reading": null,
+      "status": "multiple_devices",
+      "message": "Please provide a single device."
+    },
+    {
+      "variant": "rotate_plus_10",
+      "reading": null,
+      "status": "multiple_devices",
+      "message": "Please provide a single device."
+    },
+    {
+      "variant": "resize_70_percent",
+      "reading": null,
+      "status": "multiple_devices",
+      "message": "Please provide a single device."
+    }
+  ]
+}

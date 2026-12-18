@@ -1,0 +1,22 @@
+{
+  "epochs": 4,
+  "batch_size": 4,
+  "seed": 20261217,
+  "dropout": 0.1,
+  "lr": 3e-05,
+  "weight_decay": 0.0001,
+  "model": "torchvision RetinaNet ResNet50 FPN v2",
+  "pretraining": "COCO_V1",
+  "classification_loss": "RetinaNet sigmoid focal loss",
+  "normalization": "GroupNorm head; backbone BatchNorm running stats frozen during fine-tuning",
+  "augmentation": "55% real reading crops, 60% rotations +/-40 degrees, photometric jitter; no synthetic scenes",
+  "selection": "mean of validation all-class F1 and decimal-only F1 at IoU .5",
+  "manifest_sha256": "2048e1e82fb5548d7ca97013893f51e61f70702749b1869993b4894a6f811bc9",
+  "train_images": 3291,
+  "val_images": 314,
+  "device": "cuda",
+  "cuda_visible_devices": "2",
+  "torch": "2.5.1+cu121",
+  "initial_checkpoint_sha256": "cbd2d57b4aec8a234316c2581341baf6a64cc19b04d0a5e769319cfe3844d5db",
+  "sampling": "2x weight for training photos with annotated decimal"
+}

@@ -1,0 +1,716 @@
+{
+  "health": {
+    "ok": true,
+    "model": "glucose_real_retinanet",
+    "pipeline_version": 2,
+    "checkpoint_epoch": 1,
+    "maximums": {
+      "mmol/L": 33.3,
+      "mg/dL": 600.0
+    }
+  },
+  "passed": 5,
+  "invalid_unit_http_status": 400,
+  "cases": [
+    {
+      "file": "OIP-C (1).webp",
+      "requested_unit": "mg/dL",
+      "reading": "118",
+      "digits": "118",
+      "status": "candidate_needs_review",
+      "primary_digit_boxes": [
+        {
+          "xyxy": [
+            225.6,
+            222.42,
+            292.99,
+            302.62
+          ],
+          "class": "1",
+          "score": 0.6838
+        },
+        {
+          "xyxy": [
+            256.1,
+            182.88,
+            326.98,
+            268.58
+          ],
+          "class": "1",
+          "score": 0.6454
+        },
+        {
+          "xyxy": [
+            262.69,
+            142.87,
+            365.83,
+            254.8
+          ],
+          "class": "8",
+          "score": 0.8622
+        }
+      ],
+      "decimal_candidates": [],
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            225.6,
+            222.42,
+            292.99,
+            302.62
+          ],
+          "class": "1",
+          "score": 0.6838
+        },
+        {
+          "xyxy": [
+            256.1,
+            182.88,
+            326.98,
+            268.58
+          ],
+          "class": "1",
+          "score": 0.6454
+        },
+        {
+          "xyxy": [
+            262.69,
+            142.87,
+            365.83,
+            254.8
+          ],
+          "class": "8",
+          "score": 0.8622
+        }
+      ],
+      "rotation_degrees": -15,
+      "crop_readings": [
+        "118",
+        "118"
+      ],
+      "pipeline_version": 2,
+      "view_checks": [
+        {
+          "angle": -15,
+          "full_digits": "118",
+          "crop_readings": [
+            "118",
+            "118"
+          ]
+        },
+        {
+          "angle": 0,
+          "full_digits": "18",
+          "crop_readings": [
+            "18"
+          ]
+        },
+        {
+          "angle": -30,
+          "full_digits": "118",
+          "crop_readings": [
+            "118",
+            "118"
+          ]
+        }
+      ],
+      "decimal_policy": "detected_dot_and_two_crop_agreement; never inserted from value limits",
+      "unit": "mg/dL",
+      "unit_source": "user_confirmed",
+      "range_check": {
+        "checked": true,
+        "maximum": 600.0,
+        "profile": "common_meter_upper_limit",
+        "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+      },
+      "message": "Candidate reading is within the configured range; verify it against the photograph.",
+      "latency_ms": 2944.0,
+      "image_size": [
+        474,
+        484
+      ],
+      "model": "glucose_real_retinanet"
+    },
+    {
+      "file": "OIP-C (4).webp",
+      "requested_unit": "mmol/L",
+      "reading": null,
+      "status": "multiple_devices",
+      "message": "Please provide a single device.",
+      "reason": "multiple_reading_regions",
+      "reading_region_count": 3,
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            314.5,
+            151.77,
+            333.95,
+            187.07
+          ],
+          "class": "6",
+          "score": 0.9718
+        },
+        {
+          "xyxy": [
+            199.81,
+            129.26,
+            220.37,
+            165.08
+          ],
+          "class": "6",
+          "score": 0.9653
+        },
+        {
+          "xyxy": [
+            181.15,
+            128.95,
+            202.42,
+            165.09
+          ],
+          "class": "6",
+          "score": 0.9498
+        },
+        {
+          "xyxy": [
+            333.0,
+            151.49,
+            352.61,
+            186.28
+          ],
+          "class": "5",
+          "score": 0.9378
+        },
+        {
+          "xyxy": [
+            419.79,
+            145.4,
+            440.25,
+            181.97
+          ],
+          "class": "5",
+          "score": 0.8112
+        },
+        {
+          "xyxy": [
+            441.2,
+            146.06,
+            462.73,
+            182.55
+          ],
+          "class": "9",
+          "score": 0.8069
+        },
+        {
+          "xyxy": [
+            161.84,
+            30.73,
+            179.26,
+            58.26
+          ],
+          "class": "6",
+          "score": 0.6397
+        },
+        {
+          "xyxy": [
+            194.6,
+            159.5,
+            201.75,
+            167.26
+          ],
+          "class": ".",
+          "score": 0.5013
+        },
+        {
+          "xyxy": [
+            191.22,
+            150.66,
+            201.76,
+            166.21
+          ],
+          "class": ".",
+          "score": 0.4768
+        },
+        {
+          "xyxy": [
+            330.44,
+            161.83,
+            346.34,
+            187.34
+          ],
+          "class": ".",
+          "score": 0.4732
+        },
+        {
+          "xyxy": [
+            330.5,
+            176.03,
+            340.0,
+            187.99
+          ],
+          "class": ".",
+          "score": 0.4539
+        },
+        {
+          "xyxy": [
+            330.11,
+            180.43,
+            337.12,
+            188.8
+          ],
+          "class": ".",
+          "score": 0.4397
+        },
+        {
+          "xyxy": [
+            327.22,
+            174.94,
+            336.77,
+            188.14
+          ],
+          "class": ".",
+          "score": 0.407
+        },
+        {
+          "xyxy": [
+            195.81,
+            151.79,
+            206.58,
+            166.42
+          ],
+          "class": ".",
+          "score": 0.38
+        },
+        {
+          "xyxy": [
+            321.08,
+            159.9,
+            336.04,
+            188.17
+          ],
+          "class": ".",
+          "score": 0.3713
+        },
+        {
+          "xyxy": [
+            195.58,
+            135.84,
+            212.93,
+            167.19
+          ],
+          "class": ".",
+          "score": 0.339
+        },
+        {
+          "xyxy": [
+            321.08,
+            159.9,
+            336.04,
+            188.17
+          ],
+          "class": "6",
+          "score": 0.3262
+        },
+        {
+          "xyxy": [
+            436.97,
+            163.09,
+            451.93,
+            182.38
+          ],
+          "class": ".",
+          "score": 0.3104
+        },
+        {
+          "xyxy": [
+            437.6,
+            173.64,
+            447.56,
+            183.19
+          ],
+          "class": ".",
+          "score": 0.3102
+        }
+      ],
+      "primary_digit_boxes": [],
+      "decimal_candidates": [],
+      "digits": "",
+      "pipeline_version": 2,
+      "unit": "mmol/L",
+      "unit_source": "user_confirmed",
+      "range_check": {
+        "checked": false,
+        "maximum": null,
+        "profile": "common_meter_upper_limit",
+        "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+      },
+      "latency_ms": 224.9,
+      "image_size": [
+        474,
+        315
+      ],
+      "model": "glucose_real_retinanet"
+    },
+    {
+      "file": "1922.jpg_wh860.jpg",
+      "requested_unit": "mg/dL",
+      "reading": "122",
+      "digits": "122",
+      "status": "candidate_needs_review",
+      "primary_digit_boxes": [
+        {
+          "xyxy": [
+            443.91,
+            199.34,
+            480.38,
+            260.91
+          ],
+          "class": "1",
+          "score": 0.8078
+        },
+        {
+          "xyxy": [
+            458.2,
+            199.31,
+            523.57,
+            278.33
+          ],
+          "class": "2",
+          "score": 0.7921
+        },
+        {
+          "xyxy": [
+            508.25,
+            214.5,
+            564.49,
+            294.93
+          ],
+          "class": "2",
+          "score": 0.7383
+        }
+      ],
+      "decimal_candidates": [],
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            443.91,
+            199.34,
+            480.38,
+            260.91
+          ],
+          "class": "1",
+          "score": 0.8078
+        },
+        {
+          "xyxy": [
+            458.2,
+            199.31,
+            523.57,
+            278.33
+          ],
+          "class": "2",
+          "score": 0.7921
+        },
+        {
+          "xyxy": [
+            508.25,
+            214.5,
+            564.49,
+            294.93
+          ],
+          "class": "2",
+          "score": 0.7383
+        }
+      ],
+      "rotation_degrees": 0,
+      "crop_readings": [
+        "122",
+        "122"
+      ],
+      "pipeline_version": 2,
+      "view_checks": [
+        {
+          "angle": 0,
+          "full_digits": "122",
+          "crop_readings": [
+            "122",
+            "122"
+          ]
+        },
+        {
+          "angle": -15,
+          "full_digits": "122",
+          "crop_readings": [
+            "122",
+            "122"
+          ]
+        },
+        {
+          "angle": 15,
+          "full_digits": "122",
+          "crop_readings": [
+            "122",
+            "1.22"
+          ]
+        }
+      ],
+      "decimal_policy": "detected_dot_and_two_crop_agreement; never inserted from value limits",
+      "unit": "mg/dL",
+      "unit_source": "user_confirmed",
+      "range_check": {
+        "checked": true,
+        "maximum": 600.0,
+        "profile": "common_meter_upper_limit",
+        "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+      },
+      "message": "Candidate reading is within the configured range; verify it against the photograph.",
+      "latency_ms": 1411.2,
+      "image_size": [
+        860,
+        572
+      ],
+      "model": "glucose_real_retinanet"
+    },
+    {
+      "file": "1922.jpg_wh860.jpg",
+      "requested_unit": "mmol/L",
+      "reading": null,
+      "digits": "122",
+      "status": "out_of_range",
+      "primary_digit_boxes": [
+        {
+          "xyxy": [
+            443.91,
+            199.34,
+            480.38,
+            260.91
+          ],
+          "class": "1",
+          "score": 0.8078
+        },
+        {
+          "xyxy": [
+            458.2,
+            199.31,
+            523.57,
+            278.33
+          ],
+          "class": "2",
+          "score": 0.7921
+        },
+        {
+          "xyxy": [
+            508.25,
+            214.5,
+            564.49,
+            294.93
+          ],
+          "class": "2",
+          "score": 0.7383
+        }
+      ],
+      "decimal_candidates": [],
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            443.91,
+            199.34,
+            480.38,
+            260.91
+          ],
+          "class": "1",
+          "score": 0.8078
+        },
+        {
+          "xyxy": [
+            458.2,
+            199.31,
+            523.57,
+            278.33
+          ],
+          "class": "2",
+          "score": 0.7921
+        },
+        {
+          "xyxy": [
+            508.25,
+            214.5,
+            564.49,
+            294.93
+          ],
+          "class": "2",
+          "score": 0.7383
+        }
+      ],
+      "rotation_degrees": 0,
+      "crop_readings": [
+        "122",
+        "122"
+      ],
+      "pipeline_version": 2,
+      "view_checks": [
+        {
+          "angle": 0,
+          "full_digits": "122",
+          "crop_readings": [
+            "122",
+            "122"
+          ]
+        },
+        {
+          "angle": -15,
+          "full_digits": "122",
+          "crop_readings": [
+            "122",
+            "122"
+          ]
+        },
+        {
+          "angle": 15,
+          "full_digits": "122",
+          "crop_readings": [
+            "122",
+            "1.22"
+          ]
+        }
+      ],
+      "decimal_policy": "detected_dot_and_two_crop_agreement; never inserted from value limits",
+      "unit": "mmol/L",
+      "unit_source": "user_confirmed",
+      "range_check": {
+        "checked": true,
+        "maximum": 33.3,
+        "profile": "common_meter_upper_limit",
+        "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+      },
+      "raw_reading": "122",
+      "message": "Candidate reading exceeds the configured upper limit of 33.3 mmol/L; check the unit, decimal point and device model. No decimal point has been inserted automatically.",
+      "latency_ms": 1475.3,
+      "image_size": [
+        860,
+        572
+      ],
+      "model": "glucose_real_retinanet"
+    },
+    {
+      "file": "v2-59cfb2c8c0eb5c8a9e062b5bd2753800_720w.webp",
+      "requested_unit": "mmol/L",
+      "reading": "7.9",
+      "digits": "79",
+      "status": "candidate_needs_review",
+      "primary_digit_boxes": [
+        {
+          "xyxy": [
+            339.24,
+            392.37,
+            397.48,
+            461.6
+          ],
+          "class": "7",
+          "score": 0.9337
+        },
+        {
+          "xyxy": [
+            371.72,
+            396.14,
+            431.66,
+            468.8
+          ],
+          "class": "9",
+          "score": 0.6953
+        }
+      ],
+      "decimal_candidates": [
+        {
+          "xyxy": [
+            374.94,
+            450.75,
+            385.7,
+            461.69
+          ],
+          "class": ".",
+          "score": 0.4166
+        }
+      ],
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            339.24,
+            392.37,
+            397.48,
+            461.6
+          ],
+          "class": "7",
+          "score": 0.9337
+        },
+        {
+          "xyxy": [
+            371.72,
+            396.14,
+            431.66,
+            468.8
+          ],
+          "class": "9",
+          "score": 0.6953
+        },
+        {
+          "xyxy": [
+            374.94,
+            450.75,
+            385.7,
+            461.69
+          ],
+          "class": ".",
+          "score": 0.4166
+        }
+      ],
+      "rotation_degrees": 15,
+      "crop_readings": [
+        "7.9",
+        "7.9"
+      ],
+      "pipeline_version": 2,
+      "view_checks": [
+        {
+          "angle": 0,
+          "full_digits": "79",
+          "crop_readings": [
+            "7.9",
+            "79"
+          ]
+        },
+        {
+          "angle": 15,
+          "full_digits": "79",
+          "crop_readings": [
+            "7.9",
+            "7.9"
+          ]
+        },
+        {
+          "angle": -15,
+          "full_digits": "79",
+          "crop_readings": [
+            "79",
+            "79"
+          ]
+        }
+      ],
+      "decimal_policy": "detected_dot_and_two_crop_agreement; never inserted from value limits",
+      "unit": "mmol/L",
+      "unit_source": "user_confirmed",
+      "range_check": {
+        "checked": true,
+        "maximum": 33.3,
+        "profile": "common_meter_upper_limit",
+        "source": "https://www.accu-chek.com.ph/meter-systems/guide/support"
+      },
+      "message": "Candidate reading is within the configured range; verify it against the photograph.",
+      "latency_ms": 1502.8,
+      "image_size": [
+        650,
+        866
+      ],
+      "model": "glucose_real_retinanet"
+    }
+  ]
+}

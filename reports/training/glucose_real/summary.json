@@ -1,0 +1,22 @@
+{
+  "epochs": 5,
+  "batch_size": 4,
+  "seed": 20261216,
+  "dropout": 0.1,
+  "lr": 0.0002,
+  "weight_decay": 0.0001,
+  "model": "torchvision RetinaNet ResNet50 FPN v2",
+  "pretraining": "COCO_V1",
+  "classification_loss": "RetinaNet sigmoid focal loss",
+  "normalization": "GroupNorm head; backbone BatchNorm running stats frozen during fine-tuning",
+  "augmentation": "publisher real-image transformations plus photometric jitter and light blur",
+  "selection": "validation digit-box F1 at IoU 0.5; test and user photos untouched",
+  "manifest_sha256": "2048e1e82fb5548d7ca97013893f51e61f70702749b1869993b4894a6f811bc9",
+  "train_images": 3291,
+  "val_images": 314,
+  "device": "cuda",
+  "cuda_visible_devices": "1",
+  "torch": "2.5.1+cu121",
+  "best_val_f1_iou50": 0.9326871297792138,
+  "wall_seconds": 407.20500121079385
+}

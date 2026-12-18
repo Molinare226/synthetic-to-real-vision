@@ -1,0 +1,157 @@
+[
+  {
+    "file": "670cff61c3d792451.png_e1080.webp",
+    "exact_match": false,
+    "closest_dhash": [
+      {
+        "distance": 16,
+        "split": "train",
+        "source_stem": "mg_608_jpg"
+      },
+      {
+        "distance": 18,
+        "split": "train",
+        "source_stem": "mg_631_jpg"
+      },
+      {
+        "distance": 18,
+        "split": "train",
+        "source_stem": "mg_634_jpg"
+      },
+      {
+        "distance": 18,
+        "split": "train",
+        "source_stem": "mg_920_jpg"
+      },
+      {
+        "distance": 18,
+        "split": "train",
+        "source_stem": "mg_694_jpg"
+      }
+    ]
+  },
+  {
+    "file": "65911fc2e0bb82294.jpg_e1080.webp",
+    "exact_match": false,
+    "closest_dhash": [
+      {
+        "distance": 15,
+        "split": "train",
+        "source_stem": "mg_777_jpg"
+      },
+      {
+        "distance": 15,
+        "split": "train",
+        "source_stem": "mmol_303_jpg"
+      },
+      {
+        "distance": 16,
+        "split": "train",
+        "source_stem": "mg_777_jpg"
+      },
+      {
+        "distance": 17,
+        "split": "train",
+        "source_stem": "mg_777_jpg"
+      },
+      {
+        "distance": 17,
+        "split": "train",
+        "source_stem": "mmol_303_jpg"
+      }
+    ]
+  },
+  {
+    "file": "OIP-C (2).webp",
+    "exact_match": false,
+    "closest_dhash": [
+      {
+        "distance": 15,
+        "split": "train",
+        "source_stem": "mg_128_jpg"
+      },
+      {
+        "distance": 16,
+        "split": "train",
+        "source_stem": "mg_1052_jpg"
+      },
+      {
+        "distance": 16,
+        "split": "train",
+        "source_stem": "mg_1084_jpg"
+      },
+      {
+        "distance": 17,
+        "split": "train",
+        "source_stem": "mmol_427_jpg"
+      },
+      {
+        "distance": 18,
+        "split": "train",
+        "source_stem": "mg_679_jpg"
+      }
+    ]
+  },
+  {
+    "file": "OIP-C.webp",
+    "exact_match": false,
+    "closest_dhash": [
+      {
+        "distance": 17,
+        "split": "train",
+        "source_stem": "mmol_448_jpg"
+      },
+      {
+        "distance": 17,
+        "split": "train",
+        "source_stem": "mg_1014_jpg"
+      },
+      {
+        "distance": 17,
+        "split": "train",
+        "source_stem": "mg_876_jpg"
+      },
+      {
+        "distance": 17,
+        "split": "train",
+        "source_stem": "mg_499_jpg"
+      },
+      {
+        "distance": 18,
+        "split": "train",
+        "source_stem": "mg_1104_jpg"
+      }
+    ]
+  },
+  {
+    "file": "R-C.jpg",
+    "exact_match": false,
+    "closest_dhash": [
+      {
+        "distance": 17,
+        "split": "val",
+        "source_stem": "mg_55_jpg"
+      },
+      {
+        "distance": 18,
+        "split": "train",
+        "source_stem": "mg_448_jpg"
+      },
+      {
+        "distance": 19,
+        "split": "train",
+        "source_stem": "mg_175_jpg"
+      },
+      {
+        "distance": 20,
+        "split": "train",
+        "source_stem": "mg_98_jpg"
+      },
+      {
+        "distance": 20,
+        "split": "train",
+        "source_stem": "mg_929_jpg"
+      }
+    ]
+  }
+]

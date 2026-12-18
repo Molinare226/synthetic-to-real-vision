@@ -1,0 +1,14 @@
+{
+  "source_archive": "PaddleOCR-release-2.6.zip",
+  "source_archive_sha256": "431dc8d5f640e991be4db67cf29064fc4f8678b25ba07c26152170c28a135c62",
+  "source_version": "2.6.1.0",
+  "license": "Apache-2.0",
+  "source_files": 1950,
+  "trained_weights_in_archive": false,
+  "data_manifest_sha256": "fc3d0608138b19919869f1e5e126e973ae6419b4afd76b585412d279e92d70be",
+  "train_crops": 107,
+  "validation_crops": 19,
+  "test_crops_exported": 0,
+  "config": "integrations/paddleocr_2_6/rec_meter_mv3_ctc.yml",
+  "status": "prepared_only_no_paddle_runtime_or_trained_model"
+}

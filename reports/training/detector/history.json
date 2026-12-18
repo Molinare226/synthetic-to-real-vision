@@ -1,0 +1,68 @@
+[
+  {
+    "step": 100,
+    "train_loss": 2.11523668885231,
+    "elapsed_seconds": 29.04061190003995,
+    "validation": {
+      "count": 19,
+      "top1_recall_iou50": 1.0,
+      "mean_iou": 0.901880116216824,
+      "score_threshold": 0.3
+    }
+  },
+  {
+    "step": 200,
+    "train_loss": 0.6107003176212311,
+    "elapsed_seconds": 55.99731630005408,
+    "validation": {
+      "count": 19,
+      "top1_recall_iou50": 1.0,
+      "mean_iou": 0.9096272985306939,
+      "score_threshold": 0.3
+    }
+  },
+  {
+    "step": 300,
+    "train_loss": 0.3115162716805935,
+    "elapsed_seconds": 67.59537049999926,
+    "validation": {
+      "count": 19,
+      "top1_recall_iou50": 1.0,
+      "mean_iou": 0.9116120286269738,
+      "score_threshold": 0.3
+    }
+  },
+  {
+    "step": 400,
+    "train_loss": 0.17837969101965429,
+    "elapsed_seconds": 78.21270610007923,
+    "validation": {
+      "count": 19,
+      "top1_recall_iou50": 1.0,
+      "mean_iou": 0.9129705760435737,
+      "score_threshold": 0.3
+    }
+  },
+  {
+    "step": 500,
+    "train_loss": 0.12991841770708562,
+    "elapsed_seconds": 88.54077359999064,
+    "validation": {
+      "count": 19,
+      "top1_recall_iou50": 1.0,
+      "mean_iou": 0.9094836271246376,
+      "score_threshold": 0.3
+    }
+  },
+  {
+    "step": 600,
+    "train_loss": 0.11238095097243786,
+    "elapsed_seconds": 99.93703790009022,
+    "validation": {
+      "count": 19,
+      "top1_recall_iou50": 1.0,
+      "mean_iou": 0.9092151314307467,
+      "score_threshold": 0.3
+    }
+  }
+]

@@ -1,0 +1,850 @@
+{
+  "raw_photos": 169,
+  "annotated_photos": 168,
+  "retained": 153,
+  "exclusions": {
+    "75": "Non-numeric status characters (hh); publisher mislabels these as digits.",
+    "117": "Non-numeric status characters (hh); publisher mislabels these as digits.",
+    "99": "Decimal point not confidently visible; do not infer from meter conventions.",
+    "150": "Glare/blur makes decimal point uncertain.",
+    "151": "Glare/blur makes decimal point uncertain; related to 150.",
+    "154": "Glare/blur makes decimal point uncertain.",
+    "156": "Glare/blur makes decimal point uncertain.",
+    "160": "Decimal position not confidently visible.",
+    "163": "Small fractional digit visible but separator uncertain.",
+    "164": "Small fractional digit visible but separator uncertain.",
+    "165": "Decimal point not confidently visible.",
+    "159": "Exact decoded-pixel duplicate of 51",
+    "161": "Exact decoded-pixel duplicate of 65",
+    "162": "Exact decoded-pixel duplicate of 7",
+    "166": "Exact decoded-pixel duplicate of 15"
+  },
+  "missing_annotation": [
+    "97"
+  ],
+  "groups": 102,
+  "group_sizes": [
+    5,
+    5,
+    4,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "splits": {
+    "train": 107,
+    "val": 19,
+    "test": 27
+  },
+  "split_groups": {
+    "train": 71,
+    "val": 15,
+    "test": 16
+  },
+  "manifest_sha256": "fc3d0608138b19919869f1e5e126e973ae6419b4afd76b585412d279e92d70be",
+  "near_or_equal_pairs": [
+    {
+      "a": "6",
+      "b": "64",
+      "phash_hamming": 32,
+      "equal_reading": true
+    },
+    {
+      "a": "11",
+      "b": "107",
+      "phash_hamming": 30,
+      "equal_reading": true
+    },
+    {
+      "a": "12",
+      "b": "76",
+      "phash_hamming": 28,
+      "equal_reading": true
+    },
+    {
+      "a": "13",
+      "b": "110",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "14",
+      "b": "118",
+      "phash_hamming": 40,
+      "equal_reading": true
+    },
+    {
+      "a": "15",
+      "b": "119",
+      "phash_hamming": 30,
+      "equal_reading": true
+    },
+    {
+      "a": "16",
+      "b": "121",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "17",
+      "b": "124",
+      "phash_hamming": 18,
+      "equal_reading": true
+    },
+    {
+      "a": "18",
+      "b": "125",
+      "phash_hamming": 18,
+      "equal_reading": true
+    },
+    {
+      "a": "19",
+      "b": "129",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "20",
+      "b": "131",
+      "phash_hamming": 18,
+      "equal_reading": true
+    },
+    {
+      "a": "23",
+      "b": "132",
+      "phash_hamming": 22,
+      "equal_reading": true
+    },
+    {
+      "a": "33",
+      "b": "137",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "36",
+      "b": "139",
+      "phash_hamming": 20,
+      "equal_reading": true
+    },
+    {
+      "a": "37",
+      "b": "157",
+      "phash_hamming": 16,
+      "equal_reading": true
+    },
+    {
+      "a": "38",
+      "b": "140",
+      "phash_hamming": 22,
+      "equal_reading": true
+    },
+    {
+      "a": "46",
+      "b": "143",
+      "phash_hamming": 20,
+      "equal_reading": true
+    },
+    {
+      "a": "48",
+      "b": "94",
+      "phash_hamming": 34,
+      "equal_reading": true
+    },
+    {
+      "a": "48",
+      "b": "112",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "48",
+      "b": "146",
+      "phash_hamming": 28,
+      "equal_reading": true
+    },
+    {
+      "a": "48",
+      "b": "148",
+      "phash_hamming": 28,
+      "equal_reading": true
+    },
+    {
+      "a": "49",
+      "b": "98",
+      "phash_hamming": 16,
+      "equal_reading": true
+    },
+    {
+      "a": "49",
+      "b": "147",
+      "phash_hamming": 18,
+      "equal_reading": true
+    },
+    {
+      "a": "50",
+      "b": "113",
+      "phash_hamming": 26,
+      "equal_reading": true
+    },
+    {
+      "a": "55",
+      "b": "100",
+      "phash_hamming": 22,
+      "equal_reading": true
+    },
+    {
+      "a": "57",
+      "b": "101",
+      "phash_hamming": 28,
+      "equal_reading": true
+    },
+    {
+      "a": "61",
+      "b": "102",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "66",
+      "b": "103",
+      "phash_hamming": 32,
+      "equal_reading": true
+    },
+    {
+      "a": "68",
+      "b": "78",
+      "phash_hamming": 26,
+      "equal_reading": true
+    },
+    {
+      "a": "68",
+      "b": "106",
+      "phash_hamming": 20,
+      "equal_reading": true
+    },
+    {
+      "a": "68",
+      "b": "115",
+      "phash_hamming": 26,
+      "equal_reading": true
+    },
+    {
+      "a": "69",
+      "b": "120",
+      "phash_hamming": 30,
+      "equal_reading": true
+    },
+    {
+      "a": "74",
+      "b": "77",
+      "phash_hamming": 18,
+      "equal_reading": true
+    },
+    {
+      "a": "78",
+      "b": "106",
+      "phash_hamming": 22,
+      "equal_reading": true
+    },
+    {
+      "a": "78",
+      "b": "115",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "80",
+      "b": "81",
+      "phash_hamming": 8,
+      "equal_reading": true
+    },
+    {
+      "a": "82",
+      "b": "114",
+      "phash_hamming": 30,
+      "equal_reading": true
+    },
+    {
+      "a": "83",
+      "b": "116",
+      "phash_hamming": 26,
+      "equal_reading": true
+    },
+    {
+      "a": "84",
+      "b": "123",
+      "phash_hamming": 22,
+      "equal_reading": true
+    },
+    {
+      "a": "86",
+      "b": "126",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "87",
+      "b": "128",
+      "phash_hamming": 22,
+      "equal_reading": true
+    },
+    {
+      "a": "88",
+      "b": "130",
+      "phash_hamming": 12,
+      "equal_reading": true
+    },
+    {
+      "a": "90",
+      "b": "134",
+      "phash_hamming": 30,
+      "equal_reading": true
+    },
+    {
+      "a": "94",
+      "b": "112",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "94",
+      "b": "146",
+      "phash_hamming": 22,
+      "equal_reading": true
+    },
+    {
+      "a": "94",
+      "b": "148",
+      "phash_hamming": 22,
+      "equal_reading": true
+    },
+    {
+      "a": "95",
+      "b": "144",
+      "phash_hamming": 26,
+      "equal_reading": true
+    },
+    {
+      "a": "95",
+      "b": "145",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "96",
+      "b": "149",
+      "phash_hamming": 34,
+      "equal_reading": true
+    },
+    {
+      "a": "98",
+      "b": "147",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "106",
+      "b": "115",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "112",
+      "b": "146",
+      "phash_hamming": 22,
+      "equal_reading": true
+    },
+    {
+      "a": "112",
+      "b": "148",
+      "phash_hamming": 14,
+      "equal_reading": true
+    },
+    {
+      "a": "122",
+      "b": "167",
+      "phash_hamming": 32,
+      "equal_reading": true
+    },
+    {
+      "a": "127",
+      "b": "168",
+      "phash_hamming": 22,
+      "equal_reading": true
+    },
+    {
+      "a": "144",
+      "b": "145",
+      "phash_hamming": 24,
+      "equal_reading": true
+    },
+    {
+      "a": "146",
+      "b": "148",
+      "phash_hamming": 22,
+      "equal_reading": true
+    }
+  ],
+  "group_members": {
+    "1": [
+      "1",
+      "4"
+    ],
+    "2": [
+      "2"
+    ],
+    "3": [
+      "3",
+      "68",
+      "78",
+      "106",
+      "115"
+    ],
+    "5": [
+      "5"
+    ],
+    "6": [
+      "6",
+      "64"
+    ],
+    "7": [
+      "7"
+    ],
+    "8": [
+      "8"
+    ],
+    "9": [
+      "9"
+    ],
+    "10": [
+      "10"
+    ],
+    "11": [
+      "11",
+      "107"
+    ],
+    "12": [
+      "12",
+      "76"
+    ],
+    "13": [
+      "13",
+      "110"
+    ],
+    "14": [
+      "14",
+      "118"
+    ],
+    "15": [
+      "15",
+      "119"
+    ],
+    "16": [
+      "16",
+      "121"
+    ],
+    "17": [
+      "17",
+      "30",
+      "124"
+    ],
+    "18": [
+      "18",
+      "125"
+    ],
+    "19": [
+      "19",
+      "129"
+    ],
+    "20": [
+      "20",
+      "131"
+    ],
+    "21": [
+      "21"
+    ],
+    "22": [
+      "22"
+    ],
+    "23": [
+      "23",
+      "132"
+    ],
+    "24": [
+      "24"
+    ],
+    "25": [
+      "25"
+    ],
+    "26": [
+      "26"
+    ],
+    "27": [
+      "27",
+      "45"
+    ],
+    "28": [
+      "28"
+    ],
+    "29": [
+      "29"
+    ],
+    "31": [
+      "31"
+    ],
+    "32": [
+      "32"
+    ],
+    "33": [
+      "33",
+      "86",
+      "126",
+      "137"
+    ],
+    "34": [
+      "34"
+    ],
+    "35": [
+      "35"
+    ],
+    "36": [
+      "36",
+      "139"
+    ],
+    "37": [
+      "37",
+      "157"
+    ],
+    "38": [
+      "38",
+      "140"
+    ],
+    "39": [
+      "39"
+    ],
+    "40": [
+      "40"
+    ],
+    "41": [
+      "41"
+    ],
+    "42": [
+      "42"
+    ],
+    "43": [
+      "43"
+    ],
+    "44": [
+      "44"
+    ],
+    "46": [
+      "46",
+      "143"
+    ],
+    "47": [
+      "47"
+    ],
+    "48": [
+      "48",
+      "94",
+      "112",
+      "146",
+      "148"
+    ],
+    "49": [
+      "49",
+      "98",
+      "147"
+    ],
+    "50": [
+      "50",
+      "113"
+    ],
+    "51": [
+      "51"
+    ],
+    "52": [
+      "52"
+    ],
+    "53": [
+      "53"
+    ],
+    "54": [
+      "54"
+    ],
+    "55": [
+      "55",
+      "100"
+    ],
+    "56": [
+      "56"
+    ],
+    "57": [
+      "57",
+      "101"
+    ],
+    "58": [
+      "58"
+    ],
+    "59": [
+      "59"
+    ],
+    "60": [
+      "60"
+    ],
+    "61": [
+      "61",
+      "102"
+    ],
+    "62": [
+      "62"
+    ],
+    "63": [
+      "63"
+    ],
+    "65": [
+      "65"
+    ],
+    "66": [
+      "66",
+      "103"
+    ],
+    "67": [
+      "67"
+    ],
+    "69": [
+      "69",
+      "120"
+    ],
+    "70": [
+      "70"
+    ],
+    "71": [
+      "71"
+    ],
+    "72": [
+      "72"
+    ],
+    "73": [
+      "73"
+    ],
+    "74": [
+      "74",
+      "77"
+    ],
+    "79": [
+      "79"
+    ],
+    "80": [
+      "80",
+      "81"
+    ],
+    "82": [
+      "82",
+      "114"
+    ],
+    "83": [
+      "83",
+      "116"
+    ],
+    "84": [
+      "84",
+      "123"
+    ],
+    "85": [
+      "85"
+    ],
+    "87": [
+      "87",
+      "128"
+    ],
+    "88": [
+      "88",
+      "130"
+    ],
+    "89": [
+      "89"
+    ],
+    "90": [
+      "90",
+      "134"
+    ],
+    "91": [
+      "91"
+    ],
+    "92": [
+      "92"
+    ],
+    "93": [
+      "93"
+    ],
+    "95": [
+      "95",
+      "144",
+      "145"
+    ],
+    "96": [
+      "96",
+      "149"
+    ],
+    "104": [
+      "104"
+    ],
+    "105": [
+      "105"
+    ],
+    "108": [
+      "108"
+    ],
+    "109": [
+      "109"
+    ],
+    "111": [
+      "111"
+    ],
+    "122": [
+      "122",
+      "167"
+    ],
+    "127": [
+      "127",
+      "168"
+    ],
+    "133": [
+      "133"
+    ],
+    "135": [
+      "135"
+    ],
+    "136": [
+      "136"
+    ],
+    "138": [
+      "138"
+    ],
+    "141": [
+      "141"
+    ],
+    "142": [
+      "142"
+    ],
+    "152": [
+      "152"
+    ],
+    "153": [
+      "153"
+    ],
+    "155": [
+      "155"
+    ],
+    "158": [
+      "158"
+    ],
+    "169": [
+      "169"
+    ]
+  },
+  "important_limitations": [
+    "Mostly display-centric photos, not necessarily full instrument housings.",
+    "Electric-meter LCD photos do not validate glucose meters or emissive LED screens.",
+    "Decimal labels are assistant visual annotations, requiring independent review before publication.",
+    "No verified device identities; same-device leakage cannot be ruled out by proxy grouping."
+  ]
+}

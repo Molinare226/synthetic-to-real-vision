@@ -1,0 +1,352 @@
+{
+  "checkpoint_sha256": "cbd2d57b4aec8a234316c2581341baf6a64cc19b04d0a5e769319cfe3844d5db",
+  "checkpoint_epoch": 4,
+  "device": "cuda",
+  "rows": [
+    {
+      "file": "670cff61c3d792451.png_e1080.webp",
+      "sha256": "cf2661dd3ec25f8a3964c75d0f0af7dccd59f7ff08601e68c6a99a0a32dd8fb1",
+      "latency_ms": 1112.7,
+      "reading": "5.7",
+      "unit": null,
+      "status": "candidate_needs_review",
+      "digits": "57",
+      "primary_digit_boxes": [
+        {
+          "xyxy": [
+            518.15,
+            379.35,
+            599.36,
+            519.1
+          ],
+          "class": "5",
+          "score": 0.9946
+        },
+        {
+          "xyxy": [
+            614.19,
+            384.68,
+            682.52,
+            513.27
+          ],
+          "class": "7",
+          "score": 0.9998
+        }
+      ],
+      "decimal_candidates": [
+        {
+          "xyxy": [
+            578.38,
+            498.56,
+            601.41,
+            524.69
+          ],
+          "class": ".",
+          "score": 0.7199
+        }
+      ],
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            614.19,
+            384.68,
+            682.52,
+            513.27
+          ],
+          "class": "7",
+          "score": 0.9998
+        },
+        {
+          "xyxy": [
+            518.15,
+            379.35,
+            599.36,
+            519.1
+          ],
+          "class": "5",
+          "score": 0.9946
+        },
+        {
+          "xyxy": [
+            578.38,
+            498.56,
+            601.41,
+            524.69
+          ],
+          "class": ".",
+          "score": 0.7199
+        }
+      ],
+      "note": "Digit and decimal boxes are model predictions; unit is not trained. Verify against the photo."
+    },
+    {
+      "file": "65911fc2e0bb82294.jpg_e1080.webp",
+      "sha256": "8c91644083db6aeac24b3b87c92d29d201fa66398542be75e30a7b06d22952c5",
+      "latency_ms": 116.9,
+      "reading": "5.8",
+      "unit": null,
+      "status": "candidate_needs_review",
+      "digits": "58",
+      "primary_digit_boxes": [
+        {
+          "xyxy": [
+            460.94,
+            405.28,
+            548.06,
+            606.29
+          ],
+          "class": "5",
+          "score": 0.9913
+        },
+        {
+          "xyxy": [
+            541.58,
+            404.05,
+            632.47,
+            605.09
+          ],
+          "class": "8",
+          "score": 0.9982
+        }
+      ],
+      "decimal_candidates": [
+        {
+          "xyxy": [
+            518.81,
+            577.31,
+            542.27,
+            606.42
+          ],
+          "class": ".",
+          "score": 0.5546
+        }
+      ],
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            541.58,
+            404.05,
+            632.47,
+            605.09
+          ],
+          "class": "8",
+          "score": 0.9982
+        },
+        {
+          "xyxy": [
+            460.94,
+            405.28,
+            548.06,
+            606.29
+          ],
+          "class": "5",
+          "score": 0.9913
+        },
+        {
+          "xyxy": [
+            518.81,
+            577.31,
+            542.27,
+            606.42
+          ],
+          "class": ".",
+          "score": 0.5546
+        }
+      ],
+      "note": "Digit and decimal boxes are model predictions; unit is not trained. Verify against the photo."
+    },
+    {
+      "file": "OIP-C (2).webp",
+      "sha256": "33499f4a00a6f86767757f32f760c745fcc4260f7cf4e362e705f825ad4bbd70",
+      "latency_ms": 76.2,
+      "reading": "7.0",
+      "unit": null,
+      "status": "candidate_needs_review",
+      "digits": "70",
+      "primary_digit_boxes": [
+        {
+          "xyxy": [
+            228.72,
+            79.06,
+            279.85,
+            162.93
+          ],
+          "class": "7",
+          "score": 0.9559
+        },
+        {
+          "xyxy": [
+            257.13,
+            95.13,
+            326.55,
+            179.76
+          ],
+          "class": "0",
+          "score": 0.9963
+        }
+      ],
+      "decimal_candidates": [
+        {
+          "xyxy": [
+            250.08,
+            155.54,
+            260.6,
+            166.46
+          ],
+          "class": ".",
+          "score": 0.5015
+        }
+      ],
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            257.13,
+            95.13,
+            326.55,
+            179.76
+          ],
+          "class": "0",
+          "score": 0.9963
+        },
+        {
+          "xyxy": [
+            228.72,
+            79.06,
+            279.85,
+            162.93
+          ],
+          "class": "7",
+          "score": 0.9559
+        },
+        {
+          "xyxy": [
+            234.84,
+            79.74,
+            280.57,
+            164.37
+          ],
+          "class": "1",
+          "score": 0.7579
+        },
+        {
+          "xyxy": [
+            248.22,
+            234.51,
+            266.56,
+            257.6
+          ],
+          "class": "5",
+          "score": 0.5137
+        },
+        {
+          "xyxy": [
+            250.08,
+            155.54,
+            260.6,
+            166.46
+          ],
+          "class": ".",
+          "score": 0.5015
+        },
+        {
+          "xyxy": [
+            247.23,
+            90.73,
+            304.37,
+            174.95
+          ],
+          "class": "1",
+          "score": 0.2925
+        },
+        {
+          "xyxy": [
+            217.78,
+            222.68,
+            236.73,
+            247.65
+          ],
+          "class": "9",
+          "score": 0.283
+        }
+      ],
+      "note": "Digit and decimal boxes are model predictions; unit is not trained. Verify against the photo."
+    },
+    {
+      "file": "OIP-C.webp",
+      "sha256": "cf5cc0279f57552c9a253ce18f8414013629ecb5e913232ec3192a40b37362fc",
+      "latency_ms": 45.4,
+      "reading": null,
+      "unit": null,
+      "status": "no_reading",
+      "digits": "",
+      "primary_digit_boxes": [],
+      "decimal_candidates": [],
+      "all_digit_boxes": [],
+      "note": "Digit and decimal boxes are model predictions; unit is not trained. Verify against the photo."
+    },
+    {
+      "file": "R-C.jpg",
+      "sha256": "fe3443ea7e51d49ef5267f368cf363b787f48c2754ab9f4bc60b48d6ab1c50cd",
+      "latency_ms": 45.4,
+      "reading": null,
+      "unit": null,
+      "status": "no_reading",
+      "digits": "",
+      "primary_digit_boxes": [],
+      "decimal_candidates": [],
+      "all_digit_boxes": [
+        {
+          "xyxy": [
+            235.52,
+            154.96,
+            251.95,
+            187.65
+          ],
+          "class": "3",
+          "score": 0.972
+        },
+        {
+          "xyxy": [
+            307.9,
+            154.7,
+            324.72,
+            188.14
+          ],
+          "class": "9",
+          "score": 0.9218
+        },
+        {
+          "xyxy": [
+            223.81,
+            156.0,
+            234.14,
+            186.94
+          ],
+          "class": "1",
+          "score": 0.9121
+        },
+        {
+          "xyxy": [
+            288.27,
+            155.08,
+            305.69,
+            187.71
+          ],
+          "class": "2",
+          "score": 0.7318
+        },
+        {
+          "xyxy": [
+            252.27,
+            155.3,
+            270.21,
+            187.74
+          ],
+          "class": "0",
+          "score": 0.4093
+        }
+      ],
+      "note": "Digit and decimal boxes are model predictions; unit is not trained. Verify against the photo."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "7",
+    "target": "003186.5",
+    "prediction": "0030199.3"
+  },
+  {
+    "id": "15",
+    "target": "10082.1",
+    "prediction": "1006.9"
+  },
+  {
+    "id": "21",
+    "target": "2008.8",
+    "prediction": "20065.9"
+  },
+  {
+    "id": "34",
+    "target": "2181.2",
+    "prediction": "7161.8"
+  },
+  {
+    "id": "39",
+    "target": "2383.3",
+    "prediction": "2365.7"
+  },
+  {
+    "id": "56",
+    "target": "000263.0",
+    "prediction": "00053.3"
+  },
+  {
+    "id": "61",
+    "target": "8733.2",
+    "prediction": "1523.2"
+  },
+  {
+    "id": "66",
+    "target": "1643.2",
+    "prediction": "142.8"
+  },
+  {
+    "id": "83",
+    "target": "007205.4",
+    "prediction": "00123.1"
+  },
+  {
+    "id": "85",
+    "target": "3247.0",
+    "prediction": "23347.7"
+  },
+  {
+    "id": "102",
+    "target": "8733.2",
+    "prediction": "100158.2"
+  },
+  {
+    "id": "103",
+    "target": "1643.2",
+    "prediction": "14.7"
+  },
+  {
+    "id": "104",
+    "target": "1792.7",
+    "prediction": "103.7"
+  },
+  {
+    "id": "111",
+    "target": "003749.0",
+    "prediction": "0024598.1"
+  },
+  {
+    "id": "116",
+    "target": "007205.4",
+    "prediction": "10004588.1"
+  },
+  {
+    "id": "119",
+    "target": "10082.1",
+    "prediction": "400."
+  },
+  {
+    "id": "136",
+    "target": "2703.7",
+    "prediction": "2170.0"
+  },
+  {
+    "id": "138",
+    "target": "9845.9",
+    "prediction": "648.9"
+  },
+  {
+    "id": "142",
+    "target": "001008.8",
+    "prediction": "20188.8"
+  }
+]

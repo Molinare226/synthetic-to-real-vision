@@ -1,0 +1,51 @@
+{
+  "html_ok": true,
+  "examples": 27,
+  "metrics": {
+    "verified": true,
+    "count": 27,
+    "cnn_correct": 13,
+    "vit_correct": 0
+  },
+  "upload_result": {
+    "cnn": {
+      "model": "cnn",
+      "reading": "7014.1",
+      "box_xyxy": [
+        834.7329711914062,
+        671.5048828125,
+        1892.463134765625,
+        1043.6812744140625
+      ],
+      "detector_score": 0.9848971962928772,
+      "detector_threshold": 0.3,
+      "status": "reading_unverified",
+      "latency_ms": 1127.0074000349268,
+      "image_size": [
+        2560,
+        1440
+      ],
+      "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation."
+    },
+    "vit": {
+      "model": "vit",
+      "reading": "1014.9",
+      "box_xyxy": [
+        834.7329711914062,
+        671.5048828125,
+        1892.463134765625,
+        1043.6812744140625
+      ],
+      "detector_score": 0.9848971962928772,
+      "detector_threshold": 0.3,
+      "status": "reading_unverified",
+      "latency_ms": 301.45100003574044,
+      "image_size": [
+        2560,
+        1440
+      ],
+      "note": "Raw OCR string; no decimal insertion, dictionary correction or measurement interpretation."
+    }
+  },
+  "bad_image_status": 400
+}

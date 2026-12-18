@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "glucose_regression_tests_passed": 4,
+  "api_smoke_report": "reports/glucose_api_smoke.json",
+  "validation_report": "reports/glucose_val_results.json",
+  "test_report": "reports/glucose_test_results.json",
+  "external_report": "reports/glucose_new_external.json",
+  "local_remote_checkpoint_sha256_match": true,
+  "remote_gpus_released": true,
+  "implementation_sha256": {
+    "src/segment_ocr/glucose_real.py": "ab1a7cd6f603408ed528f13d24bd7dbf0ce898d82c788a28beaf5074c1abb877",
+    "src/segment_ocr/glucose_train.py": "aef1ecb0876d3b0eaa0b7d78efe0e0a03319df3f85500f41b1e3cbe4c6d151d2",
+    "src/segment_ocr/glucose_evaluate.py": "6dbfbce4174859766bb31d2dab0efef6253985ffaa70c5a9d4e20e4c6a9d3474",
+    "src/segment_ocr/glucose_api.py": "0f21e8e1d7f49007520e578a8ae32e42bb5daf8eed5a30a7687545095dbafff1",
+    "scripts/prepare_glucose_real.py": "0705bb3cb3ab6603424e5ab38b99bd6f5b016058d15a0201e4106fa2792e74a4",
+    "scripts/measure_glucose_external.py": "e3442169f04bbd7577b35b985d5e94803191cff63c8b6aa249a801ec385d40c1",
+    "scripts/verify_glucose_api.py": "fe3098d3f393d1fa71e6515851043713ca8c9c0b169ab0717e6f58c49033df3b",
+    "tests/test_glucose_real.py": "06cf48843fe3e3523946fc02f9b07433ff101217f4ee435d3c098ac0c9819072"
+  }
+}

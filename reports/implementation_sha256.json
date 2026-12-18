@@ -1,0 +1,19 @@
+{
+  "src/segment_ocr/data.py": "8a4964ddab2671d30e80170fa475b97862c478cead58660ca47ba64015ec11d8",
+  "src/segment_ocr/demo.py": "aa0d3ce906d5cf6cdc4740fcaee43f951190f5a0f939792be7b168b733e777e8",
+  "src/segment_ocr/evaluate.py": "e0d548da736f68efe87709394491c45ce0ed214730972743e6894d5849c026de",
+  "src/segment_ocr/metrics.py": "08ce132130279b4f2f4471e3ddeba9ecaa70fa4bf6365f13f615f366f6a44bf5",
+  "src/segment_ocr/models.py": "aee8f0a6a4fea1dcfed336083c5571084966ae892a5c42ff946c86ccad796439",
+  "src/segment_ocr/predict.py": "5ee2aca98b0b683297dac593eae5b0c96f1e8302e554949dd6dca5d143518598",
+  "src/segment_ocr/train.py": "bef0f7713d7f74a751538b5c2d1dcae1b54bcf0e47c84f49477b10b43e4ef704",
+  "src/segment_ocr/__init__.py": "f7b2a469d18cc10ebdbd66d36ee8cc7fcbbb6682d3146bc4b1dd4bd6f6019a4a",
+  "scripts/audit_data.py": "384f3c9573cee2cbc82788691f6d9104739ec195e0e296a9e827e2e07bc1ee4e",
+  "scripts/download_weights.py": "dfed75d67f4777854ec87c6fe8b7ab292e9d6abfa23885f6b448993c37ccf695",
+  "scripts/download_yuva.py": "4abdb1e6902fc2ec32688a76c4d669a486c2cf80314d8fab00456ad1c9d5d81b",
+  "scripts/normalize_checkpoint_metadata.py": "e0269e2580c38baaf126375d8dc487f61d6ca54dc8dddcda3786462d2fc25f19",
+  "scripts/prepare_data.py": "341d3d6b17ab114af8d1edb08b7c018829e23a90e2f33de2cec7124433ce9458",
+  "scripts/write_report.py": "fd409cf29be02f2d1d6981918ed1750026e8c904ebb181e09a299c684e51ac70",
+  "data/reading_review.json": "c327b277471312b0bad09ed19b59112d094e6c8e8f144105c1a3d1f6b3cc418b",
+  "data/processed/manifest.json": "fc3d0608138b19919869f1e5e126e973ae6419b4afd76b585412d279e92d70be",
+  "requirements-lock-local.txt": "04cf568a7f89f34671c2fc63ef946515e9a9322dd49a1de3a6e3508e869ba77a"
+}

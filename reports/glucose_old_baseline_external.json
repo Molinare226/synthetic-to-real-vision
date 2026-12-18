@@ -1,0 +1,37 @@
+[
+  {
+    "file": "670cff61c3d792451.png_e1080.webp",
+    "reading": null,
+    "box_xyxy": null,
+    "detector_score": 0.049235958606004715
+  },
+  {
+    "file": "65911fc2e0bb82294.jpg_e1080.webp",
+    "reading": null,
+    "box_xyxy": null,
+    "detector_score": 0.01652861200273037
+  },
+  {
+    "file": "OIP-C (2).webp",
+    "reading": null,
+    "box_xyxy": null,
+    "detector_score": 0.01570708490908146
+  },
+  {
+    "file": "OIP-C.webp",
+    "reading": "7.",
+    "box_xyxy": [
+      1.9054911136627197,
+      70.60042572021484,
+      262.0019226074219,
+      252.18214416503906
+    ],
+    "detector_score": 0.9888325929641724
+  },
+  {
+    "file": "R-C.jpg",
+    "reading": null,
+    "box_xyxy": null,
+    "detector_score": 0.006555945612490177
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-15",
+  "unit_tests": {
+    "passed": 5,
+    "failed": 0
+  },
+  "checkpoint_and_manifest_hashes_match": true,
+  "shared_detector_outputs_identical": true,
+  "http_real_photo_upload": "pass",
+  "http_invalid_image": "400 as expected",
+  "browser": "Edge: example 10 displayed CNN 7014.1 and ViT 1014.9 with green detection boxes and quality summary",
+  "training_running": false,
+  "demo_server_running": false,
+  "github_published": false
+}
