@@ -1,371 +1,113 @@
-# Instrument Display OCR
+# Few-Shot Synthetic Vision
 
-A deep learning project for recognising numerical readings from real-world instrument display images, with an initial focus on glucose meters and electricity meters.
+Few-shot subject-driven image generation for lightweight visual recognition and synthetic-to-real generalisation. Seven-segment instrument displays are the first test case.
 
-The project investigates different model architectures, image localisation strategies, recognition pipelines and reliability mechanisms using publicly available real-world datasets.
+**Research status** · The preliminary OCR prototypes, procedural generators and development experiments are complete. The few-shot diffusion comparisons, proposed three-stage recogniser and independent benchmark are planned.
 
-All inference is performed locally without relying on cloud-based OCR services.
+[Research roadmap](docs/ROADMAP.md) · [Preliminary research](docs/PRELIMINARY_RESEARCH.md) · [References](REFERENCES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-**Experimental Research Prototype · v0.1.0 · Author: Xieyu Huang**
+## Motivation
 
-[Experimental reports](reports/README.md) · [References](REFERENCES.md) · [Changelog](CHANGELOG.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+Real instruments vary in housing, display layout, typeface, reflections and camera angle. Collecting diverse, labelled photographs for each instrument is expensive. A few reference photos may help a generator preserve a specific instrument while varying how it is photographed. The research question is whether those variations improve recognition on real photographs, particularly for small details such as decimal points.
 
-## Current Status
+## Research questions
 
-**Latest pipeline revision: v2.1 — 17 December 2026**
+1. With a fixed real-image budget, does subject-conditioned synthetic training improve exact readings on real photographs compared with conventional real-image augmentation and procedural synthesis?
+2. How do reference conditioning, parameter-efficient fine-tuning and spatial controls affect device fidelity, capture diversity and label accuracy?
+3. Which gains transfer to new capture sessions for a referenced instrument, and which transfer to device families absent from task-specific training and conditioning?
+4. Can a lightweight recogniser retain accuracy and reliable rejection while reducing end-to-end inference cost?
 
-| Component | Architecture | Status |
-|---|---|---|
-| Glucose meter recognition | RetinaNet | Implemented, v2.1 |
-| Electricity meter localisation | SSDLite / MobileNetV3-Large | Implemented |
-| CNN-based recognition | ResNet-18 + BiLSTM + CTC | Baseline completed |
-| Transformer-based recognition | DeiT-Tiny + BiLSTM + CTC | Baseline completed |
-| PaddleOCR integration | PaddleOCR 2.6 | Evaluated as an alternative |
-| Local inference API | Glucose meter recognition service | Tested |
-| Cross-device generalisation | Independent device-level evaluation | Future work |
+## Proposed few-shot generation
 
-## Project Objectives
+Use an agreed number of reference photos per source subject, starting with 1, 3 and 5 as candidate budgets. Here a **subject** is an instrument or display identity. Record the physical unit, model family and capture session. Vary viewpoints, distances, backgrounds, lighting and reflections while controlling the intended layout and reading.
 
-- Recognise numerical readings directly from real-world instrument images.
-- Preserve decimal points and leading zeros without introducing unsupported corrections.
-- Compare CNN-based and Transformer-based recognition architectures.
-- Investigate recognition failures under different image conditions.
-- Reduce unreliable predictions through visual verification and rejection mechanisms.
-- Establish a reproducible experimental pipeline for future research.
+| Candidate | Question it answers |
+| --- | --- |
+| Procedural synthesis, including existing synthetic-v2 | What do automatically labelled, controllable renders achieve? |
+| Pretrained text-to-image diffusion with text prompts | What does the common base checkpoint achieve without subject references? |
+| DreamBooth-style subject fine-tuning | How much fidelity does direct adaptation recover from a few reference photos? |
+| DreamBooth objective with LoRA | Can updating fewer parameters deliver comparable utility with lower adaptation cost? |
+| Pretrained IP-Adapter with reference photos | How well does image conditioning work with the base checkpoint frozen? |
+| Structural conditioning, such as ControlNet with an edge map or screen-layout mask | Does explicit geometry preserve the reading region and character layout? |
 
-## 1. Glucose Meter Recognition
+DreamBooth defines a subject-adaptation approach, LoRA provides a way to parameterise weight updates, and IP-Adapter conditions generation on reference images. Structural conditioning will be compared with and without a selected subject-conditioning method using the same base checkpoint where compatibility permits. These are proposed comparisons. [Generation references](REFERENCES.md#10-few-shot-generation-and-evaluation-references)
 
-### Architecture
+A requested reading is only a generation control. Read back and audit the output before assigning a label. One candidate is to render digits and decimal points into a verified screen geometry and propagate their masks into image coordinates. For direct generation, require visual verification of the reading and regions, record exclusions, and report the retained fraction. Check for near-copies of reference photos and record the model revision, conditioning inputs, prompts, seeds and generation cost.
 
-The glucose meter pipeline uses RetinaNet to detect individual digits and decimal points directly from real-world photographs.
+## Proposed lightweight recognition pipeline
 
-The model incorporates focal loss, Group Normalisation and dropout.
+**Screen Detection → Reading Region Detection → Digit Recognition**
 
-The refined pipeline additionally introduces:
+| Stage | Input and output |
+| --- | --- |
+| Screen detection | Full photograph → candidate screen boxes or corners. This stage can support perspective correction and multi-screen checks. |
+| Reading region detection | Screen crop → primary reading region. Auxiliary date, unit and status displays can provide context. |
+| Digit recognition | Reading crop → ordered digit string, including decimal points and leading zeros, with evidence for acceptance or rejection. |
 
-- Reading-region localisation and rotation refinement.
-- Verification using two enlarged crop variants.
-- Visual evidence for decimal point recognition.
-- Cross-orientation image verification.
-- Rejection when multiple primary reading regions or contradictory readings are detected; this does not guarantee detection of every physical device.
-- Unit-dependent upper-bound validation.
-
-The system does not insert decimal points based solely on numerical range constraints.
-
-For example, a reading of `122 mg/dL` must not be automatically converted into `1.22`.
+Start with a small detector and a compact CNN sequence recogniser, then measure per-stage latency and end-to-end cost on a named device. Use annotated screen and reading crops to separate localisation failures from digit recognition failures. The existing glucose reader detects characters with RetinaNet and assembles them through rotation and crop verification. The electricity branch provides a historical reading localiser and CNN/DeiT recognition baselines. Both are preliminary implementations and reference points for the proposed pipeline. [Existing OCR implementations](docs/PRELIMINARY_RESEARCH.md)
 
-### Experimental Results
+## Proposed synthetic-to-real evaluation
 
-The initial glucose meter model was trained and evaluated on 17 December 2026.
+- **Splits.** Reserve disjoint real evaluation data by device family, physical unit, source and capture session where known. Detect duplicates and derivatives across splits. Report separately a new-session test for referenced instruments and a held-out-family test whose devices contribute no task-specific training images or generator references. Keep the confirmation set outside generator calibration, threshold selection and checkpoint selection.
+- **Comparisons.** Start with real-only training, real training with standard augmentation, synthetic-only training, joint training and synthetic pretraining followed by real fine-tuning. Hold downstream architecture and model selection fixed. Compare substitution at equal training updates and addition at matched real exposures, recording extra computation for the latter. Use the same reference pool and accepted synthetic-image budget where applicable and report generation rejects and costs.
+- **Metrics.** Use full-reading exact match on all readable images, including rejected ones. Record incorrect acceptance, false rejection, coverage and decimal-point errors. Measure screen and reading localisation, character detection, parameters, and warm batch-one latency. Account for device-level clustering in paired comparisons and report variation across seeds for key contrasts.
+- **Checkpoints.** Select with end-to-end validation accuracy subject to a predeclared incorrect-acceptance criterion. Freeze the reader and its decision settings before confirmation testing.
 
-| Metric | Result |
-|---|---|
-| Training hardware | NVIDIA RTX 4090 |
-| Training duration | Approximately 6 min 47 sec |
-| Frozen test set | 156 images |
-| Correct full readings | 137 |
-| Exact-match accuracy | 87.8% |
-
-The initial pipeline successfully recognised readings of `5.7`, `5.8` and `7.0` from three clear evaluation photographs. A blurred image and an electricity meter negative example returned no reading.
-
-The latest v2.1 revision restores recognition of an orange-backlit `7.0` reading through cross-orientation visual evidence while preserving multi-device rejection.
-
-The reported 87.8% accuracy belongs to the initial glucose meter model and should not be interpreted as a verified performance metric for v2.1.
-
-| Version and evaluation scope | Exact readings / all images | Rejected | Accepted incorrectly |
-| --- | --- | --- | --- |
-| v1 frozen test | 137/156 (87.8%) | See original error analysis | See original error analysis |
-| v2 regression on the previously inspected test set | 146/156 (93.6%) | 8 | 2 |
-| v2.1 targeted regression | One correct recovery among 10 previous rejection cases; no new incorrect acceptance | Four multi-device variants still rejected | No full benchmark rerun |
+## Preliminary research and findings
 
-v2 validation agreement was 297/314 (94.6%). Reusing an inspected test set provides regression evidence, not a fresh generalisation estimate. Full strings are reconstructed from digit boxes and contain annotation errors. See [v1](reports/glucose_step1_update.md), [v2](reports/glucose_v2_update.md) and [v2.1](reports/glucose_v21_update.md).
+| Completed work | Evidence and scope |
+| --- | --- |
+| Electricity-meter baselines | The single-split pilot recorded 13/27 exact end-to-end readings for the CNN and 0/27 for the evaluated DeiT-Tiny recipe. [Electricity pilot](reports/pilot_report.md) |
+| Glucose-meter reader and local API | The initial prototype recorded 137/156 exact readings on its historical test split. The updated reader added crop and rotation verification and recorded 146/156 in regression on that previously inspected split. The v2.1 report documents targeted regression. [Initial results](reports/glucose_step1_update.md) · [v2 regression](reports/glucose_v2_update.md) · [v2.1](reports/glucose_v21_update.md) |
+| Phases 1–3B | Completed the audit, two procedural generators, controlled single-seed pilot and reader failure diagnosis. The pilot documents unequal real exposure and development-only scoring. Phase 3B examined why character detection and final reading can diverge. Detailed review packs remain in the local workspace. [Phase inventory and reproducibility](docs/PRELIMINARY_RESEARCH.md) |
 
-```mermaid
-flowchart LR
-    A[Photograph] --> B[Rotated full-image RetinaNet detections]
-    B --> C{Multiple primary reading regions?}
-    C -->|Yes| D[Reject: provide a single device]
-    C -->|No| E[Enlarged crops and visual decimal verification]
-    E --> F{Consistent spatial and text evidence?}
-    F -->|No| G[Reject ambiguous reading]
-    F -->|Yes| H[Optional upper-limit check with user-confirmed unit]
-    H --> I[Candidate reading or range rejection]
-```
+The existing results describe preliminary engineering experiments. Performance estimates for independently held-out device families and for few-shot generation remain open.
 
-The diagram describes implemented control flow, not measured performance. No unit is inferred from a filename or a numerical value.
+## Roadmap
 
-### Dataset
+1. **Protocol design in progress.** Define reference budgets, usage rights, device-group splits and matched comparisons.
+2. **Next experiment.** Pilot the generation methods on a small set of authorised reference subjects and inspect identity, geometry, rendered readings and near-duplicates.
+3. **Planned integration.** Establish the lightweight recognition baseline and compare procedural and subject-driven synthetic data under controlled exposure budgets.
+4. **Planned confirmation.** Run the locked real-image evaluation and report uncertainty, rejection behaviour and cost.
 
-The glucose meter model uses the publicly available GlucometerOCR v3 dataset from Roboflow Universe.
-
-A class-name mapping inconsistency was identified in the exported dataset. The correction and corresponding data audit are documented in the experimental reports.
-
-## 2. Electricity Meter Recognition
-
-### Recognition Pipeline
-
-```text
-Input Image
-     |
-     v
-SSDLite Reading Localisation
-     |
-     v
-Original-Resolution Crop
-     |
-     v
-Image Resize (64 x 384)
-     |
-     +-----------------------+
-     |                       |
-     v                       v
-ResNet-18                DeiT-Tiny
-     |                       |
-     +-----------------------+
-                 |
-                 v
-         Feature Projection
-                 |
-                 v
-               BiLSTM
-                 |
-                 v
-            CTC Decoding
-                 |
-                 v
-          Predicted Reading
-```
-
-### Model Comparison
-
-| Component | CNN Baseline | Transformer Baseline |
-|---|---|---|
-| Backbone | ResNet-18 | DeiT-Tiny/16 |
-| Pretraining | ImageNet-1K | ImageNet-1K |
-| Input resolution | 64 × 384 | 64 × 384 |
-| Sequence length | 24 | 24 |
-| Feature projection | 256 dimensions | 256 dimensions |
-| Recognition head | BiLSTM + CTC | BiLSTM + CTC |
-| Training updates | 2,000 | 2,000 |
-| Batch size | 16 | 16 |
-
-Both recognition models share the same localisation pipeline, recognition head, training split, augmentation settings and random seed.
-
-This experimental design provides an initial comparison between convolutional and Transformer-based feature extraction under consistent training conditions.
-
-### Dataset
-
-The electricity meter experiments use the YUVA EB v1 dataset, distributed under the CC0-1.0 licence.
-
-| Dataset Statistic | Count |
-|---|---:|
-| Original photographs | 169 |
-| Annotated photographs | 168 |
-| Original digit bounding boxes | 977 |
-| Retained photographs | 153 |
-| Training samples | 107 |
-| Validation samples | 19 |
-| Test samples | 27 |
-| Acquisition/reading proxy groups | 102 |
-
-Additional reading transcriptions were created to preserve decimal points and leading zeros.
-
-Duplicate images, ambiguous readings and related views were considered during dataset preparation to reduce potential data leakage.
-
-However, reliable physical device identifiers are unavailable. Therefore, the current evaluation cannot establish strict device-level generalisation.
-
-### Recorded electricity meter results
-
-Single seed 20261215, 27 held-out images, fixed split and shared frozen localiser:
-
-| Recogniser | Annotated-crop exact match | End-to-end exact match | End-to-end CER | Training wall time | Warm median latency |
-| --- | --- | --- | --- | --- | --- |
-| ResNet-18 CNN | 15/27 (55.6%) | **13/27 (48.1%)** | 10.9% | 25.83 minutes | 118.9 ms |
-| DeiT-Tiny/16 | 0/27 (0.0%) | **0/27 (0.0%)** | 53.0% | 36.80 minutes | 121.3 ms |
-
-The localiser achieved top-1 recall at IoU ≥ 0.5 of 27/27, with mean IoU 0.895. This is not COCO mAP. Training/timing used an RTX 2000 Ada laptop GPU. Differences in backbone/pretraining remain confounders despite shared training settings. This particular small-data ViT recipe failed; the result does not show that ViTs are generally unsuitable for OCR.
-
-### Recorded qualitative failures
-
-![First six electricity meter failure cases, YUVA EB v1, CC0-1.0](reports/failure_examples.jpg)
-
-These are recorded predictions, including failures rather than selected successes. The figure derives from YUVA EB v1 by KARTHICK K and Kavaskar S, published under CC0-1.0; annotations and layout were added by this project. Errors include leading zeros, repeated digits, decimal points and tilt. The [full pilot report](reports/pilot_report.md) explains selection, costs and limitations; [all predictions](reports/all_holdout_predictions.md) preserve the complete set. Glucose and external web photographs are not republished because upstream image rights are not independently verified.
-
-### PaddleOCR Integration
-
-PaddleOCR 2.6 was evaluated as an alternative text-region localisation method.
-
-On the 19-image validation set, its localisation performance did not exceed that of the existing project-specific detector.
-
-The default electricity meter pipeline therefore continues to use the fine-tuned SSDLite detector.
-
-## 3. Evaluation Methodology
-
-The project evaluates recognition performance using:
-
-- Exact-match reading accuracy.
-- Character Error Rate (CER).
-- Recognition accuracy using annotated bounding boxes.
-- End-to-end recognition accuracy using automatically detected regions.
-- Qualitative failure analysis.
-- Rejection behaviour on ambiguous or unsupported inputs.
-
-A prediction is considered correct only when every character matches the reference reading.
-
-Missed detections are counted as recognition failures.
-
-## 4. Quick Start
-
-### Environment setup
-
-Use Python **3.11 or newer**; Python 3.12 was used for the recorded experiments. Clone and install from the repository root in an independent virtual environment:
-
-```bash
-git clone https://github.com/Molinare226/instrument-display-ocr.git
-cd instrument-display-ocr
-python -m venv .venv
-```
-
-Activate it with `.venv\Scripts\Activate.ps1` in PowerShell, or `source .venv/bin/activate` on POSIX systems. Then:
-
-```bash
-python -m pip install --upgrade pip
-# CPU example using the historical remote training library versions:
-python -m pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -e .
-python -m unittest discover -s tests -v
-```
-
-For NVIDIA GPUs, choose the appropriate matched torch/torchvision build from the [official PyTorch installation instructions](https://pytorch.org/get-started/locally/). Do not mix the separate Paddle environment into this environment. Dataset-dependent tests explicitly skip when local manifests are absent; policy, decoding and geometry tests still run.
-
-Use the editable source checkout and run commands from its root: existing scripts resolve datasets and checkpoints relative to the project source. A standalone wheel is not a self-contained model distribution. The historical local dependency snapshot is `requirements-lock-local.txt`; remote run snapshots are in [training records](reports/training/README.md).
-
-**Datasets and trained checkpoints are not included.** The public release provides source, configurations and recorded results, not an instantly usable pretrained service. Prepare data and train as below, or restore your own verified project checkpoints at the listed paths. Upstream ImageNet/COCO weights alone cannot recognise instrument readings.
-
-### Data preparation and training
-
-Electricity meter baseline, on a fresh checkout:
-
-```bash
-python scripts/download_yuva.py
-python scripts/prepare_data.py
-python scripts/audit_data.py
-python scripts/download_weights.py
-python -m segment_ocr.train --model detector --steps 600 --batch-size 8
-python -m segment_ocr.train --model cnn --steps 2000 --batch-size 16
-python -m segment_ocr.train --model vit --steps 2000 --batch-size 16
-python -m segment_ocr.evaluate
-```
-
-The data downloader verifies publisher hashes; weight download verification checks published filename hash prefixes and records full digests. Sources and historical full checksums are in [REFERENCES.md](REFERENCES.md). The saved electricity manifest is [archived here](reports/training/electricity_manifest.json); regenerate the local copy under `data/processed/`. Checkpoints are expected at `artifacts/detector/best.pt`, `artifacts/cnn/best.pt` and `artifacts/vit/best.pt`.
-
-Acquire [GlucometerOCR v3](https://universe.roboflow.com/ta2-miykr/glucometerocr/dataset/3) yourself as a COCO export, subject to its terms; do not commit credentials or the archive. Then:
-
-```bash
-python scripts/prepare_glucose_real.py --zip /path/to/GlucometerOCR.v3i.coco.zip
-python -m segment_ocr.glucose_train --epochs 5 --batch-size 4 --device cuda
-python -m segment_ocr.glucose_evaluate --split val
-python -m segment_ocr.glucose_evaluate --split test
-python -m segment_ocr.glucose_refine_train --epochs 4 --device cuda
-python scripts/evaluate_glucose_v2.py --help
-```
-
-The importer preserves raw classes, explicitly corrects shifted category names and excludes one malformed original-image group. The exact source archive hash is recorded in the references. v1 writes `artifacts/glucose_real/best.pt`; refinement writes `artifacts/glucose_refined/best.pt`. The API defaults to the refined weights. CPU inference is supported; the above training recipes used one GPU. Check free GPUs with `nvidia-smi` and set `CUDA_VISIBLE_DEVICES` on shared servers.
-
-These commands reproduce training intentionally; none was run during release preparation. Existing training/evaluation scripts protect various outputs against overwriting. Historical reports already shipped in this repository should be retained: use a separate experimental checkout or an explicit new `--output` where supported rather than replacing published records. Run `--help` on argument-driven commands for available options. The original evaluation module refuses to replace its existing hold-out report.
-
-### Model selection and error analysis
-
-Electricity models use AdamW, validation exact match then CER, fixed 2,000-update budgets and one seed. Glucose v1 uses validation digit-box F1; refinement uses the mean of overall and decimal-only box F1. Test scores do not select checkpoints. Recorded configurations and histories are in [reports/training](reports/training/README.md).
-
-The glucose v1 test errors were six missing readings, eight decimal-only mismatches and five digit-string mismatches. Small digits, tilt, reflections and imperfect reference-box ordering remain issues. v2.1 uses correlated multi-view evidence, not a calibrated confidence probability. Unit recognition and physical device counting are not trained tasks.
-
-### Electricity Meter Demo
-
-```bash
-python -m segment_ocr.demo --open
-```
-
-Open the local demo at `http://127.0.0.1:8765`.
-
-### Single-Image Inference
-
-```bash
-python -m segment_ocr.predict --image meter.jpg --model cnn --output artifacts/my_cnn
-```
-
-```bash
-python -m segment_ocr.predict --image meter.jpg --model vit --output artifacts/my_vit
-```
-
-The inference pipeline generates a JSON prediction and an annotated image.
-
-### Glucose Meter API
-
-On Windows, launch the service using `Start glucose API.cmd`.
-
-The local service is available at `http://127.0.0.1:8766`.
-
-Recognition endpoint:
-
-```text
-POST /api/glucose/recognize
-```
-
-Start it portably with `python -m segment_ocr.glucose_api --open` after obtaining the refined checkpoint. The current pipeline revision can be checked through `/health` (`pipeline_revision: "2.1"`).
-
-```bash
-curl -X POST -H "Content-Type: application/octet-stream" --data-binary @meter.jpg "http://127.0.0.1:8766/api/glucose/recognize?unit=mmol%2FL&preview=1"
-```
-
-On Windows, use `curl.exe`. Send raw image bytes, not multipart form data. `unit` may be `mmol/L` or `mg/dL`; omit it if unconfirmed. `preview=1` includes an annotated JPEG. Rejections return `reading:null` and a machine-readable status, including `multiple_devices`, `uncertain_reading`, `out_of_range` or `no_reading`. Multi-device rejection displays `Please provide a single device.`. Accepted values remain `candidate_needs_review`.
-
-The API binds to loopback only. It is a local research service, not a production or authenticated public endpoint. Requests are limited to 20 MB and 24 million pixels. Range checks default to 33.3 mmol/L or 600 mg/dL; these are configurable device upper limits, not normal physiological ranges. Verify specifications for the actual meter.
-
-## 5. Current Limitations
-
-- The electricity meter dataset is relatively small.
-- Reliable physical device identifiers are unavailable.
-- The existing experiments do not establish generalisation to unseen device domains.
-- Dataset transcriptions and reconstructed ground truth require further independent verification.
-- The CNN and ViT comparison currently relies on a single data split and random seed.
-- Fixed-resolution resizing may introduce aspect-ratio distortion.
-- Glucose meter recognition remains sensitive to image quality and device-specific display characteristics.
-- Recognition outputs require manual verification and must not be used as the sole basis for medical decisions.
-
-## 6. Future Work
-
-- Expand the dataset to include more device types and display conditions.
-- Establish independent device-level evaluation protocols.
-- Investigate perspective correction and alternative preprocessing strategies.
-- Conduct controlled hyperparameter optimisation.
-- Evaluate domain generalisation techniques.
-- Perform repeated experiments across multiple random seeds.
-- Explore synthetic data generation and augmentation.
-- Investigate multi-GPU training and distributed training efficiency.
+The [research roadmap](docs/ROADMAP.md) records the decision points for each stage.
 
 ## Repository structure
 
-```text
-src/segment_ocr/          Models, training, inference, local APIs
-scripts/                 Download, data audit, evaluation and regression helpers
-tests/                   Decoding, geometry, data and rejection-policy tests
-integrations/paddleocr_2_6/  Optional integration configs, licence and report
-data/reading_review.json Transcriptions and exclusions; no source photographs
-reports/                 Recorded predictions, metrics and English reports
-reports/training/        Historical configurations, histories and split metadata
-artifacts/               Local checkpoints and outputs (ignored)
-weights/                 Downloaded upstream weights (ignored)
-```
+| Path | Contents |
+| --- | --- |
+| [src/segment_ocr/](src/segment_ocr/) | Existing OCR models, training entry points, inference and local APIs |
+| [scripts/](scripts/) and [tests/](tests/) | Data preparation, audits, evaluation and regression tests |
+| [integrations/paddleocr_2_6/](integrations/paddleocr_2_6/) | Optional PaddleOCR experiments and attribution |
+| [reports/](reports/) | Earlier report and training record index |
+| [docs/](docs/) | Research plan and archived documentation |
+| `experiments/` and `artifacts/` | Locally preserved Phase 2/3 code and artefacts described in the preliminary inventory. Availability depends on the checkout. |
 
-## Licence and attribution
+## Installation and reproducibility
 
-Original project code is licensed under the [MIT License](LICENSE), copyright © 2026 Xieyu Huang. Established architectures and methods are credited in [REFERENCES.md](REFERENCES.md). Modified PaddleOCR YAML templates retain Apache-2.0 terms. Dataset and pretrained-weight rights are separate from software licences; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Data, checkpoints, vendor source, credentials and machine-specific records are excluded from the public release. Historical local files remain preserved.
+From an editable checkout root, use Python **3.11 or 3.12** for the pinned example below. Create and activate a virtual environment. In PowerShell use `.venv\Scripts\Activate.ps1` in place of the POSIX activation command.
 
-## Disclaimer
+~~~bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -e .
+python -m unittest discover -s tests -v
+~~~
 
-This repository is an experimental computer vision project intended for engineering and research purposes.
+The example installs CPU builds of the historical torch and torchvision package versions. For GPU work, use a matched torch/torchvision build listed in the [PyTorch installation documentation](https://pytorch.org/get-started/locally/). Tests that need local data skip when its manifest is absent. The install provides the existing `segment_ocr` package. Diffusion dependencies, datasets and checkpoints are provisioned separately.
 
-It is not a clinically validated medical device or a certified instrument-reading system.
+With an authorised refined checkpoint at `artifacts/glucose_refined/best.pt`, run `python -m segment_ocr.glucose_api --open` from the repository root. The existing v2.1 demo serves images locally at [127.0.0.1:8766](http://127.0.0.1:8766/). Use the [preliminary reproduction guide](docs/PRELIMINARY_RESEARCH.md#reproduction) for original commands, split metadata and recorded environments. Use a separate output directory or checkout for reproduction runs that would otherwise write to historical paths.
 
-All predicted readings should be independently verified against the original instrument display.
+## Limitations
+
+- Preliminary data lack complete physical-device provenance, and some reference strings were reconstructed from character boxes. Test families, sessions and sources need independent verification.
+- A pretrained generator may have encountered a public product image before task-specific work. Report what is held out from controlled data and avoid assuming that pretrained data are fully known.
+- Generated screens can contain misshapen segments, invented units or incorrect decimal points. Visual fidelity and label correctness are separate evaluation outcomes.
+- The initial task covers seven-segment displays. Other visual recognition tasks, runtime reductions and real-device transfer require their own evaluation.
+- The glucose prototype is a research tool. Verify returned readings against the instrument display.
+
+## References and licensing
+
+See [REFERENCES.md](REFERENCES.md) for preliminary OCR, datasets, subject-driven generation and evaluation literature. Original software is provided under the [MIT License](LICENSE). Dataset, image, checkpoint and upstream model terms are documented separately in the [third-party notices](THIRD_PARTY_NOTICES.md). The [publication review](docs/PUBLICATION_REVIEW.md) records the scope of the local audit.

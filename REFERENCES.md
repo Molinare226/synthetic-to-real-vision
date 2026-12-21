@@ -155,7 +155,7 @@ d4dadbd2e51a8e85809a035afa390e8312d6c9206ae6bcd98e094fa61f623529
 
 ## 7. Planned Research and Experimental Methods
 
-Future directions are described in the [README](README.md#6-future-work); earlier private planning documents are not part of this release.
+The [research roadmap](docs/ROADMAP.md) describes the current plan. The items below were considered during the preliminary domain generalisation planning. The Phase 1–3B inventory is in the [preliminary research index](docs/PRELIMINARY_RESEARCH.md).
 
 The following methods have not yet been evaluated in the current pilot experiments:
 
@@ -164,7 +164,7 @@ The following methods have not yet been evaluated in the current pilot experimen
 - Stochastic Weight Averaging Densely (SWAD).
 - Invariant Risk Minimisation (IRM).
 
-These methods represent planned research directions rather than completed implementations or verified experimental achievements.
+These methods are historical research candidates. Completed experiments and results are indexed separately.
 ## 8. PaddleOCR integration provenance
 
 See the [integration report](integrations/paddleocr_2_6/README.md) for official detection/recognition weight URLs, SHA-256 digests, validation results and the historical source archive digest. The two modified YAML configurations retain Apache-2.0 terms; the original project licence does not replace them.
@@ -172,3 +172,18 @@ See the [integration report](integrations/paddleocr_2_6/README.md) for official 
 ## 9. Public release boundaries
 
 Original engineering includes dataset auditing and mapping correction, model adaptation, local APIs and evidence-based reading verification. ResNet, DeiT, RetinaNet, CTC, focal loss, GroupNorm and dropout remain prior work. None of the reported results establishes strict unseen-device domain generalisation.
+
+## 10. Few-shot generation and evaluation references
+
+These sources motivate the proposed experiments. For implementation and release status, see the [roadmap](docs/ROADMAP.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+| Reference | Application to the proposed study |
+| --- | --- |
+| Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser and Björn Ommer. *High-Resolution Image Synthesis with Latent Diffusion Models*. CVPR, 2022. [Paper](https://arxiv.org/abs/2112.10752) | Pretrained latent diffusion as a text-conditioned baseline. |
+| Nataniel Ruiz, Yuanzhen Li, Varun Jampani, Yael Pritch, Michael Rubinstein and Kfir Aberman. *DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation*. CVPR, 2023. [Paper](https://arxiv.org/abs/2208.12242) | Few-shot subject adaptation on authorised reference photographs. |
+| Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang and Weizhu Chen. *LoRA: Low-Rank Adaptation of Large Language Models*. ICLR, 2022. [Paper](https://arxiv.org/abs/2106.09685) | The original low-rank parameterisation. Its use in diffusion subject fine-tuning is a proposed comparison. |
+| Hu Ye, Jun Zhang, Sibo Liu, Xiao Han and Wei Yang. *IP-Adapter: Text Compatible Image Prompt Adapter for Text-to-Image Diffusion Models*. arXiv preprint, 2023. [Paper](https://arxiv.org/abs/2308.06721) | Image-prompt conditioning for a frozen base generator. |
+| Lvmin Zhang, Anyi Rao and Maneesh Agrawala. *Adding Conditional Control to Text-to-Image Diffusion Models*. ICCV, 2023. [Paper](https://arxiv.org/abs/2302.05543) | ControlNet as a candidate for edge or screen-layout conditioning. |
+| Ishaan Gulrajani and David Lopez-Paz. *In Search of Lost Domain Generalization*. ICLR, 2021. [Paper](https://arxiv.org/abs/2007.01434) | Comparable model selection and domain generalisation baselines. |
+| Pang Wei Koh, Shiori Sagawa, Henrik Marklund et al. *WILDS: A Benchmark of in-the-Wild Distribution Shifts*. ICML, 2021. [Paper](https://proceedings.mlr.press/v139/koh21a.html) | Evaluation design for real shifts, including group-level reporting. |
+| Yonatan Geifman and Ran El-Yaniv. *Selective Classification for Deep Neural Networks*. NeurIPS, 2017. [Paper](https://proceedings.neurips.cc/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html) | Coverage and risk as complementary measures of a recogniser that can abstain. |

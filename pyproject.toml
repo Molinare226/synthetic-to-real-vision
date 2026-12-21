@@ -5,7 +5,8 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "instrument-display-ocr"
 version = "0.1.0"
-description = "Deep learning for real-world instrument display recognition using CNN, Vision Transformer and RetinaNet, with reproducible experiments and local inference APIs."
+description = "Research in few-shot synthetic vision and synthetic-to-real generalisation, with preliminary seven-segment OCR implementations."
+keywords = ["few-shot learning", "synthetic data", "domain generalization", "computer vision", "ocr"]
 readme = "README.md"
 authors = [{name = "Xieyu Huang"}]
 license = {file = "LICENSE"}

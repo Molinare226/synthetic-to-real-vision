@@ -45,7 +45,7 @@ PYTHONPATH=third_party/PaddleOCR-release-2.6 python third_party/PaddleOCR-releas
 For a deployment bundle, specify a dedicated destination:
 
 ```bash
-python scripts/package_paddle_remote.py --remote-root /home/USER/instrument-display-ocr --source-zip ../PaddleOCR-release-2.6.zip
+python scripts/package_paddle_remote.py --remote-root /path/to/checkout --source-zip ../PaddleOCR-release-2.6.zip
 ```
 
 The local bundle includes source and train/validation crops, not credentials or test data, and is not a release asset. The [provenance record](provenance.json) describes the initial preparation stage: its `prepared_only` status does not supersede the completed experiments below.

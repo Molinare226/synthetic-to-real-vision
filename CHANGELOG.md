@@ -1,19 +1,22 @@
 # Changelog
 
-All notable changes to Instrument Display OCR are documented in this file.
+All notable changes to Few-Shot Synthetic Vision and its preliminary Instrument Display OCR project are documented in this file.
 
 The changelog follows the principles of [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Documentation
+
+- Reframed the research around few-shot subject-driven image generation, lightweight recognition and synthetic-to-real evaluation.
+- Preserved the original Instrument Display OCR README in the [documentation archive](docs/archive/README.md) and indexed [Phases 1–3B](docs/PRELIMINARY_RESEARCH.md) as preliminary work.
+- Documented the proposed three-stage recognition pipeline, verified research references, [publication boundaries](docs/PUBLICATION_REVIEW.md) and [repository rename checklist](docs/RENAME_CHECKLIST.md).
+
 ### Planned
 
-- Expand real-world datasets across different instrument types.
-- Establish independent device-level evaluation protocols.
-- Investigate perspective correction and alternative preprocessing methods.
-- Conduct systematic hyperparameter optimisation.
-- Evaluate domain generalisation methods, including MixStyle, SWAD and IRM.
-- Perform repeated experiments across multiple random seeds.
+- Compare procedural synthesis with pretrained diffusion, DreamBooth, LoRA, IP-Adapter and structural conditioning under fixed reference budgets.
+- Develop a lightweight screen detector, reading-region detector and digit recogniser.
+- Evaluate synthetic training with matched exposure controls, repeated seeds and independent device-level splits. See the [research roadmap](docs/ROADMAP.md).
 
 ## [v0.1.0] — 2026-12-18
 

@@ -2,7 +2,7 @@
 
 ## 1. Scope
 
-Instrument Display OCR incorporates and depends on third-party software, publicly available datasets, pretrained model weights and established research methods.
+This notice covers the third-party software, datasets, pretrained model weights and research methods used by the preliminary Instrument Display OCR implementations in Few-Shot Synthetic Vision.
 
 The original project code is licensed under the MIT License.
 
@@ -164,3 +164,9 @@ This repository distributes original project source, numerical experimental reco
 PyTorch, torchvision and timm are installed dependencies, not bundled copies. Their licences and upstream notices remain in their installed distributions. Additional direct dependencies are NumPy (BSD-3-Clause), Pillow (HPND/PIL licence) and PyYAML (MIT). Check the licences of exact installed versions and all transitive dependencies when redistributing an environment.
 
 YUVA EB v1's publisher page declares CC0-1.0; the figure is attributed to KARTHICK K and Kavaskar S, with project-added prediction labels/layout. GlucometerOCR's CC BY 4.0 declaration is retained as source provenance, not a warranty of rights in stock/web images. No such photographs or model weights are release assets. Manufacturer trademarks and displayed commercial products are not endorsed by this project.
+
+## 10. Proposed generator dependencies and assets
+
+Pretrained diffusion models, DreamBooth, LoRA, IP-Adapter and ControlNet-style conditioning are research candidates. The current install does not bundle them or specify a diffusion checkpoint or adapter for distribution. The [research references](REFERENCES.md#10-few-shot-generation-and-evaluation-references) provide method attribution.
+
+Record the exact upstream model and adapter revisions and review the terms for software, weights, training inputs and generated outputs before use or release. Review rights for subject reference photographs, any third-party logos or product imagery, derivative datasets and fine-tuned weights. Document approval for each asset intended for publication. See the [publication review](docs/PUBLICATION_REVIEW.md).

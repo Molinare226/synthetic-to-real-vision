@@ -2,6 +2,8 @@
 
 These records describe completed experiments, including failures and limitations. They are not evidence of strict unseen-device generalisation.
 
+For Phases 1–3B, the original README and reproducibility information, see the [preliminary research index](../docs/PRELIMINARY_RESEARCH.md).
+
 - [Electricity pilot, 15 December 2026](pilot_report.md): CNN/ViT comparison and full failure analysis.
 - [PaddleOCR integration, 16 December 2026](../integrations/paddleocr_2_6/README.md): crop comparison and exploratory recognition results.
 - [Glucose v1, 17 December 2026](glucose_step1_update.md): 137/156 exact frozen-test readings.
