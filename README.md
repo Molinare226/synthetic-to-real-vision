@@ -2,7 +2,7 @@
 
 Few-shot subject-driven image generation for lightweight visual recognition and synthetic-to-real generalisation. Seven-segment instrument displays are the first test case.
 
-**Research status** · The preliminary OCR prototypes, procedural generators and development experiments are complete. The few-shot diffusion comparisons, proposed three-stage recogniser and independent benchmark are planned.
+**Research status** · The preliminary OCR prototypes and procedural generators are complete. A three-stage recogniser has been evaluated on a single-model development set. Controlled generator and backbone comparisons and an independent benchmark are planned. [Hierarchical recognition results](experiments/phase4c5/README.md)
 
 [Research roadmap](docs/ROADMAP.md) · [Preliminary research](docs/PRELIMINARY_RESEARCH.md) · [References](REFERENCES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
@@ -34,7 +34,7 @@ DreamBooth defines a subject-adaptation approach, LoRA provides a way to paramet
 
 A requested reading is only a generation control. Read back and audit the output before assigning a label. One candidate is to render digits and decimal points into a verified screen geometry and propagate their masks into image coordinates. For direct generation, require visual verification of the reading and regions, record exclusions, and report the retained fraction. Check for near-copies of reference photos and record the model revision, conditioning inputs, prompts, seeds and generation cost.
 
-## Proposed lightweight recognition pipeline
+## Lightweight recognition pipeline
 
 **Screen Detection → Reading Region Detection → Digit Recognition**
 
@@ -44,7 +44,7 @@ A requested reading is only a generation control. Read back and audit the output
 | Reading region detection | Screen crop → primary reading region. Auxiliary date, unit and status displays can provide context. |
 | Digit recognition | Reading crop → ordered digit string, including decimal points and leading zeros, with evidence for acceptance or rejection. |
 
-Start with a small detector and a compact CNN sequence recogniser, then measure per-stage latency and end-to-end cost on a named device. Use annotated screen and reading crops to separate localisation failures from digit recognition failures. The existing glucose reader detects characters with RetinaNet and assembles them through rotation and crop verification. The electricity branch provides a historical reading localiser and CNN/DeiT recognition baselines. Both are preliminary implementations and reference points for the proposed pipeline. [Existing OCR implementations](docs/PRELIMINARY_RESEARCH.md)
+Phases 4C.4–4C.5 implemented independent RetinaNet stages for LCD localisation, primary reading-region localisation and digit detection. On 24 previously inspected Accu-Chek Active development images, the calibrated hierarchy read 24/24, matched all 65 digits and reached 87.06% digit AP75 at a median 215 ms on one RTX 4090. These integer-only development results inform future lightweight backbone comparisons. [Experimental implementation and results](experiments/phase4c5/README.md)
 
 ## Proposed synthetic-to-real evaluation
 
@@ -81,7 +81,7 @@ The [research roadmap](docs/ROADMAP.md) records the decision points for each sta
 | [integrations/paddleocr_2_6/](integrations/paddleocr_2_6/) | Optional PaddleOCR experiments and attribution |
 | [reports/](reports/) | Earlier report and training record index |
 | [docs/](docs/) | Research plan and archived documentation |
-| `experiments/` and `artifacts/` | Locally preserved Phase 2/3 code and artefacts described in the preliminary inventory. Availability depends on the checkout. |
+| [experiments/phase4c5/](experiments/phase4c5/) | Hierarchical inference, development results and coordinate tests |
 
 ## Installation and reproducibility
 

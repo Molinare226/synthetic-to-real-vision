@@ -18,7 +18,7 @@ Start with procedural synthesis and a pretrained text-only diffusion baseline. U
 
 ## 3. Establish the lightweight baseline
 
-Build the proposed screen detector, reading-region detector and digit recogniser as distinct stages. Begin with one compact configuration and compare it with the existing reader. Evaluate the detector stages with oracle crops to determine where errors enter. Report model size, measured batch-one time on a named target device and end-to-end acceptance behaviour.
+Use the verified three-stage RetinaNet hierarchy as the reference for controlled lightweight backbone comparisons. Phases 4C.4–4C.5 measured stage-level errors, oracle crops and batch-one latency on a single-model development set. Compare one stage at a time and hold the split, crop policy and reader settings fixed. [Hierarchical recognition results](../experiments/phase4c5/README.md)
 
 **Ready when** fixed real-only and real-plus-augmentation baselines run on the same split and are reproducible, including per-stage diagnostics.
 

@@ -1,0 +1,6 @@
+{
+  "iou_threshold": 0.3,
+  "confidence": 0.28,
+  "digit_aware": false,
+  "criterion": "preserve exact reads and >=98% recall first; then F1 and AP75"
+}

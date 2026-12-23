@@ -6,6 +6,10 @@ The changelog follows the principles of [Keep a Changelog](https://keepachangelo
 
 ## [Unreleased]
 
+### Added
+
+- Released the Phase 4C.4–4C.5 hierarchical inference implementation, selected preprocessing settings, coordinate tests and aggregate development results. [Experiment notes](experiments/phase4c5/README.md)
+
 ### Documentation
 
 - Reframed the research around few-shot subject-driven image generation, lightweight recognition and synthetic-to-real evaluation.
